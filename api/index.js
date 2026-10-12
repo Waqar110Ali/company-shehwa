@@ -1409,6 +1409,7 @@ __name(isCloudinaryAvatarUrl, "isCloudinaryAvatarUrl");
 
 // src/common/cloudinary/cloudinary.service.ts
 var import_common12 = require("@nestjs/common");
+var import_node_crypto = require("node:crypto");
 var __decorate12 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -1431,7 +1432,30 @@ var CloudinaryService = class CloudinaryService2 {
   constructor(cloudinary2) {
     this.cloudinary = cloudinary2;
   }
+  getUploadConfig() {
+    const { cloud_name, api_key, api_secret } = this.cloudinary.config();
+    if (!cloud_name || !api_key || !api_secret) {
+      throw new import_common12.ServiceUnavailableException("Video storage is not configured. Set CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY and CLOUDINARY_API_SECRET on the API server.");
+    }
+    return { cloud_name, api_key, api_secret };
+  }
+  createVideoUploadSignature() {
+    const { cloud_name, api_key, api_secret } = this.getUploadConfig();
+    const params = {
+      timestamp: Math.floor(Date.now() / 1e3),
+      folder: "company-management/tutorials/videos",
+      public_id: (0, import_node_crypto.randomUUID)(),
+      overwrite: false
+    };
+    return {
+      cloudName: cloud_name,
+      apiKey: api_key,
+      ...params,
+      signature: this.cloudinary.utils.api_sign_request(params, api_secret)
+    };
+  }
   async uploadFile(file, folder) {
+    this.getUploadConfig();
     return new Promise((resolve, reject) => {
       const stream = this.cloudinary.uploader.upload_stream({
         folder,
@@ -11800,6 +11824,7 @@ var CourseVideo = class CourseVideo2 {
   title;
   description;
   videoUrl;
+  cloudinaryPublicId;
   durationMinutes;
   coinCost;
   order;
@@ -11816,6 +11841,10 @@ __decorate130([
   (0, import_mongoose78.Prop)({ type: String, required: true }),
   __metadata100("design:type", String)
 ], CourseVideo.prototype, "videoUrl", void 0);
+__decorate130([
+  (0, import_mongoose78.Prop)({ type: String, default: "" }),
+  __metadata100("design:type", String)
+], CourseVideo.prototype, "cloudinaryPublicId", void 0);
 __decorate130([
   (0, import_mongoose78.Prop)({ type: Number, required: true, default: 0 }),
   __metadata100("design:type", Number)
@@ -13546,6 +13575,7 @@ var AddVideoDto = class {
   title;
   description;
   videoUrl;
+  cloudinaryPublicId;
   durationMinutes;
   coinCost;
   order;
@@ -13564,6 +13594,11 @@ __decorate155([
   (0, import_class_validator32.IsString)(),
   __metadata125("design:type", String)
 ], AddVideoDto.prototype, "videoUrl", void 0);
+__decorate155([
+  (0, import_class_validator32.IsOptional)(),
+  (0, import_class_validator32.IsString)(),
+  __metadata125("design:type", String)
+], AddVideoDto.prototype, "cloudinaryPublicId", void 0);
 __decorate155([
   (0, import_class_validator32.IsNumber)(),
   (0, import_class_validator32.Min)(0),
@@ -13759,12 +13794,19 @@ var TutorialsAdminController = class TutorialsAdminController2 {
       data: { url: upload.secure_url }
     };
   }
+  createVideoUploadSignature() {
+    return {
+      success: true,
+      data: this.cloudinary.createVideoUploadSignature()
+    };
+  }
   async uploadVideo(file) {
     const upload = await this.cloudinary.uploadFile(file, "company-management/tutorials/videos");
     return {
       success: true,
       data: {
         url: upload.secure_url,
+        publicId: upload.public_id,
         durationMinutes: upload.duration ? Math.ceil(upload.duration / 60) : void 0
       }
     };
@@ -13847,6 +13889,12 @@ __decorate159([
   __metadata129("design:paramtypes", [typeof (_h6 = typeof Express !== "undefined" && (_g8 = Express.Multer) !== void 0 && _g8.File) === "function" ? _h6 : Object]),
   __metadata129("design:returntype", Promise)
 ], TutorialsAdminController.prototype, "uploadThumbnail", null);
+__decorate159([
+  (0, import_common106.Post)("upload-video/signature"),
+  __metadata129("design:type", Function),
+  __metadata129("design:paramtypes", []),
+  __metadata129("design:returntype", void 0)
+], TutorialsAdminController.prototype, "createVideoUploadSignature", null);
 __decorate159([
   (0, import_common106.Post)("upload-video"),
   (0, import_common106.UseInterceptors)((0, import_platform_express8.FileInterceptor)("file", {
