@@ -27,7 +27,18 @@ async function bootstrap() {
   app.setGlobalPrefix("api/v1");
 
   app.enableCors({
-    origin: process.env.CLIENT_URL,
+    origin: (origin, callback) => {
+      if (
+        !origin ||
+        origin === process.env.CLIENT_URL ||
+        origin === "https://www.sarmayax.org" ||
+        origin === "https://sarmayax.org"
+      ) {
+        return callback(null, true);
+      }
+
+      return callback(new Error("Not allowed by CORS"), false);
+    },
     credentials: true,
   });
 

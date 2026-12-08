@@ -125,8 +125,12 @@ async function bootstrap() {
         return callback(null, true);
       }
 
-      // Always allow the configured production/client URL
-      if (origin === process.env.CLIENT_URL) {
+      // Allow the configured production/client URL and SarmayaX domains
+      if (
+        origin === process.env.CLIENT_URL ||
+        origin === "https://www.sarmayax.org" ||
+        origin === "https://sarmayax.org"
+      ) {
         return callback(null, true);
       }
 
