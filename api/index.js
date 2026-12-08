@@ -28,7 +28,7 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// api/index.ts
+// apps/api/api/index.ts
 var index_exports = {};
 __export(index_exports, {
   default: () => handler
@@ -39,11 +39,11 @@ var import_common109 = require("@nestjs/common");
 var import_path2 = require("path");
 var import_swagger7 = require("@nestjs/swagger");
 
-// src/app.module.ts
+// apps/api/src/app.module.ts
 var import_common108 = require("@nestjs/common");
 var import_config9 = require("@nestjs/config");
 
-// src/config/index.ts
+// apps/api/src/config/index.ts
 var config_default = [
   () => ({
     app: {
@@ -65,7 +65,7 @@ var config_default = [
   })
 ];
 
-// src/config/env.validation.ts
+// apps/api/src/config/env.validation.ts
 var Joi = __toESM(require("joi"));
 var envValidationSchema = Joi.object({
   PORT: Joi.number().default(5e3),
@@ -90,12 +90,12 @@ var envValidationSchema = Joi.object({
   CALCOM_API_KEY: Joi.string().optional()
 });
 
-// src/database/database.module.ts
+// apps/api/src/database/database.module.ts
 var import_common2 = require("@nestjs/common");
 var import_config = require("@nestjs/config");
 var import_mongoose = require("@nestjs/mongoose");
 
-// src/database/database.service.ts
+// apps/api/src/database/database.service.ts
 var import_common = require("@nestjs/common");
 var __decorate = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -123,7 +123,7 @@ DatabaseService = DatabaseService_1 = __decorate([
   (0, import_common.Injectable)()
 ], DatabaseService);
 
-// src/database/database.module.ts
+// apps/api/src/database/database.module.ts
 var __decorate2 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -162,25 +162,25 @@ DatabaseModule = __decorate2([
   })
 ], DatabaseModule);
 
-// src/users/users.module.ts
+// apps/api/src/users/users.module.ts
 var import_common18 = require("@nestjs/common");
 var import_mongoose11 = require("@nestjs/mongoose");
 
-// src/users/controllers/users.controller.ts
+// apps/api/src/users/controllers/users.controller.ts
 var import_common5 = require("@nestjs/common");
 
-// src/users/services/users.service.ts
+// apps/api/src/users/services/users.service.ts
 var import_common4 = require("@nestjs/common");
 
-// src/users/repositories/users.repository.ts
+// apps/api/src/users/repositories/users.repository.ts
 var import_common3 = require("@nestjs/common");
 var import_mongoose3 = require("@nestjs/mongoose");
 var import_mongoose4 = require("mongoose");
 
-// src/users/schemas/user.schema.ts
+// apps/api/src/users/schemas/user.schema.ts
 var import_mongoose2 = require("@nestjs/mongoose");
 
-// src/users/enums/role.enum.ts
+// apps/api/src/users/enums/role.enum.ts
 var Role;
 (function(Role3) {
   Role3["ADMIN"] = "ADMIN";
@@ -195,7 +195,7 @@ var Role;
   Role3["STUDENT"] = "STUDENT";
 })(Role || (Role = {}));
 
-// src/users/schemas/user.schema.ts
+// apps/api/src/users/schemas/user.schema.ts
 var __decorate3 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -382,7 +382,7 @@ User = __decorate3([
 ], User);
 var UserSchema = import_mongoose2.SchemaFactory.createForClass(User);
 
-// src/users/repositories/users.repository.ts
+// apps/api/src/users/repositories/users.repository.ts
 var __decorate4 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -537,7 +537,7 @@ UsersRepository = __decorate4([
   __metadata2("design:paramtypes", [typeof (_a2 = typeof import_mongoose4.Model !== "undefined" && import_mongoose4.Model) === "function" ? _a2 : Object])
 ], UsersRepository);
 
-// src/users/services/users.service.ts
+// apps/api/src/users/services/users.service.ts
 var __decorate5 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -648,7 +648,7 @@ UsersService = __decorate5([
   __metadata3("design:paramtypes", [typeof (_a3 = typeof UsersRepository !== "undefined" && UsersRepository) === "function" ? _a3 : Object])
 ], UsersService);
 
-// src/users/controllers/users.controller.ts
+// apps/api/src/users/controllers/users.controller.ts
 var __decorate6 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -698,15 +698,15 @@ UsersController = __decorate6([
   __metadata4("design:paramtypes", [typeof (_a4 = typeof UsersService !== "undefined" && UsersService) === "function" ? _a4 : Object])
 ], UsersController);
 
-// src/employees/employees.module.ts
+// apps/api/src/employees/employees.module.ts
 var import_common17 = require("@nestjs/common");
 var import_mongoose10 = require("@nestjs/mongoose");
 
-// src/employees/schemas/employee.schema.ts
+// apps/api/src/employees/schemas/employee.schema.ts
 var import_mongoose5 = require("@nestjs/mongoose");
 var import_mongoose6 = require("mongoose");
 
-// src/employees/enums/employment-type.enum.ts
+// apps/api/src/employees/enums/employment-type.enum.ts
 var EmploymentType;
 (function(EmploymentType2) {
   EmploymentType2["FULL_TIME"] = "FULL_TIME";
@@ -716,7 +716,7 @@ var EmploymentType;
   EmploymentType2["FREELANCER"] = "FREELANCER";
 })(EmploymentType || (EmploymentType = {}));
 
-// src/employees/enums/employee-status.enum.ts
+// apps/api/src/employees/enums/employee-status.enum.ts
 var EmployeeStatus;
 (function(EmployeeStatus2) {
   EmployeeStatus2["PENDING"] = "PENDING";
@@ -726,7 +726,7 @@ var EmployeeStatus;
   EmployeeStatus2["TERMINATED"] = "TERMINATED";
 })(EmployeeStatus || (EmployeeStatus = {}));
 
-// src/employees/enums/gender.enum.ts
+// apps/api/src/employees/enums/gender.enum.ts
 var Gender;
 (function(Gender2) {
   Gender2["MALE"] = "MALE";
@@ -734,7 +734,7 @@ var Gender;
   Gender2["OTHER"] = "OTHER";
 })(Gender || (Gender = {}));
 
-// src/employees/schemas/employee.schema.ts
+// apps/api/src/employees/schemas/employee.schema.ts
 var __decorate7 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -968,11 +968,11 @@ EmployeeSchema.set("toObject", {
   virtuals: true
 });
 
-// src/employees/controllers/employees.controller.ts
+// apps/api/src/employees/controllers/employees.controller.ts
 var import_common14 = require("@nestjs/common");
 var import_platform_express = require("@nestjs/platform-express");
 
-// src/auth/guards/jwt-auth.guard.ts
+// apps/api/src/auth/guards/jwt-auth.guard.ts
 var import_common6 = require("@nestjs/common");
 var import_passport = require("@nestjs/passport");
 var __decorate8 = function(decorators, target, key, desc) {
@@ -990,16 +990,16 @@ JwtAuthGuard = __decorate8([
   (0, import_common6.Injectable)()
 ], JwtAuthGuard);
 
-// src/auth/guards/roles.guard.ts
+// apps/api/src/auth/guards/roles.guard.ts
 var import_common8 = require("@nestjs/common");
 var import_core = require("@nestjs/core");
 
-// src/auth/decorators/roles.decorator.ts
+// apps/api/src/auth/decorators/roles.decorator.ts
 var import_common7 = require("@nestjs/common");
 var ROLES_KEY = "roles";
 var Roles = /* @__PURE__ */ __name((...roles) => (0, import_common7.SetMetadata)(ROLES_KEY, roles), "Roles");
 
-// src/auth/guards/roles.guard.ts
+// apps/api/src/auth/guards/roles.guard.ts
 var __decorate9 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -1045,7 +1045,7 @@ RolesGuard = __decorate9([
   __metadata6("design:paramtypes", [typeof (_a6 = typeof import_core.Reflector !== "undefined" && import_core.Reflector) === "function" ? _a6 : Object])
 ], RolesGuard);
 
-// src/auth/constants/role-groups.ts
+// apps/api/src/auth/constants/role-groups.ts
 var VIEW_ROLES = [
   Role.ADMIN,
   Role.HR,
@@ -1064,12 +1064,12 @@ var ADMIN_ONLY = [
   Role.ADMIN
 ];
 
-// src/employees/services/employees.service.ts
+// apps/api/src/employees/services/employees.service.ts
 var import_common13 = require("@nestjs/common");
 var import_mongoose9 = require("mongoose");
 var bcrypt = __toESM(require("bcrypt"));
 
-// src/employees/repositories/employees.repository.ts
+// apps/api/src/employees/repositories/employees.repository.ts
 var import_common9 = require("@nestjs/common");
 var import_mongoose7 = require("@nestjs/mongoose");
 var import_mongoose8 = require("mongoose");
@@ -1229,16 +1229,16 @@ EmployeesRepository = __decorate10([
   __metadata7("design:paramtypes", [typeof (_a7 = typeof import_mongoose8.Model !== "undefined" && import_mongoose8.Model) === "function" ? _a7 : Object])
 ], EmployeesRepository);
 
-// src/mail/mail.service.ts
+// apps/api/src/mail/mail.service.ts
 var import_common10 = require("@nestjs/common");
 var import_config2 = require("@nestjs/config");
 var import_mailer = require("@nestjs-modules/mailer");
 var import_uuid = require("uuid");
 
-// src/mail/mail.constants.ts
+// apps/api/src/mail/mail.constants.ts
 var APP_NAME = "AI Company Management Platform";
 
-// src/mail/mail.service.ts
+// apps/api/src/mail/mail.service.ts
 var __decorate11 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -1383,7 +1383,7 @@ MailService = __decorate11([
   __metadata8("design:paramtypes", [typeof (_a8 = typeof import_mailer.MailerService !== "undefined" && import_mailer.MailerService) === "function" ? _a8 : Object, typeof (_b2 = typeof import_config2.ConfigService !== "undefined" && import_config2.ConfigService) === "function" ? _b2 : Object, typeof (_c2 = typeof UsersService !== "undefined" && UsersService) === "function" ? _c2 : Object])
 ], MailService);
 
-// src/employees/config/Avatar-upload.config.ts
+// apps/api/src/employees/config/Avatar-upload.config.ts
 var import_common11 = require("@nestjs/common");
 var import_multer = require("multer");
 var AVATAR_CLOUDINARY_FOLDER = "avatars";
@@ -1407,7 +1407,7 @@ function isCloudinaryAvatarUrl(avatar) {
 }
 __name(isCloudinaryAvatarUrl, "isCloudinaryAvatarUrl");
 
-// src/common/cloudinary/cloudinary.service.ts
+// apps/api/src/common/cloudinary/cloudinary.service.ts
 var import_common12 = require("@nestjs/common");
 var import_node_crypto = require("node:crypto");
 var __decorate12 = function(decorators, target, key, desc) {
@@ -1485,7 +1485,7 @@ CloudinaryService = __decorate12([
   __metadata9("design:paramtypes", [Object])
 ], CloudinaryService);
 
-// src/employees/services/employees.service.ts
+// apps/api/src/employees/services/employees.service.ts
 var __decorate13 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -1757,7 +1757,7 @@ EmployeesService = __decorate13([
   __metadata10("design:paramtypes", [typeof (_a9 = typeof EmployeesRepository !== "undefined" && EmployeesRepository) === "function" ? _a9 : Object, typeof (_b3 = typeof UsersService !== "undefined" && UsersService) === "function" ? _b3 : Object, typeof (_c3 = typeof MailService !== "undefined" && MailService) === "function" ? _c3 : Object, typeof (_d2 = typeof CloudinaryService !== "undefined" && CloudinaryService) === "function" ? _d2 : Object])
 ], EmployeesService);
 
-// src/employees/dto/create-employee.dto.ts
+// apps/api/src/employees/dto/create-employee.dto.ts
 var import_class_validator = require("class-validator");
 var import_class_transformer = require("class-transformer");
 var __decorate14 = function(decorators, target, key, desc) {
@@ -1930,7 +1930,7 @@ __decorate14([
   __metadata11("design:type", String)
 ], CreateEmployeeDto.prototype, "password", void 0);
 
-// src/employees/dto/update-employee.dto.ts
+// apps/api/src/employees/dto/update-employee.dto.ts
 var import_mapped_types = require("@nestjs/mapped-types");
 var UpdateEmployeeDto = class extends (0, import_mapped_types.PartialType)(CreateEmployeeDto) {
   static {
@@ -1945,7 +1945,7 @@ var UpdateEmployeeDto = class extends (0, import_mapped_types.PartialType)(Creat
   role;
 };
 
-// src/employees/dto/employee-query.dto.ts
+// apps/api/src/employees/dto/employee-query.dto.ts
 var import_class_validator2 = require("class-validator");
 var import_class_transformer2 = require("class-transformer");
 var __decorate15 = function(decorators, target, key, desc) {
@@ -2028,7 +2028,7 @@ __decorate15([
   __metadata12("design:type", String)
 ], EmployeeQueryDto.prototype, "order", void 0);
 
-// src/employees/controllers/employees.controller.ts
+// apps/api/src/employees/controllers/employees.controller.ts
 var __decorate16 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -2149,7 +2149,7 @@ EmployeesController = __decorate16([
   __metadata13("design:paramtypes", [typeof (_a12 = typeof EmployeesService !== "undefined" && EmployeesService) === "function" ? _a12 : Object])
 ], EmployeesController);
 
-// src/mail/mail.module.ts
+// apps/api/src/mail/mail.module.ts
 var import_common15 = require("@nestjs/common");
 var import_config3 = require("@nestjs/config");
 var import_mailer2 = require("@nestjs-modules/mailer");
@@ -2202,10 +2202,10 @@ MailModule = __decorate17([
   })
 ], MailModule);
 
-// src/common/cloudinary/cloudinary.module.ts
+// apps/api/src/common/cloudinary/cloudinary.module.ts
 var import_common16 = require("@nestjs/common");
 
-// src/common/cloudinary/cloudinary.provider.ts
+// apps/api/src/common/cloudinary/cloudinary.provider.ts
 var import_cloudinary2 = require("cloudinary");
 var import_config4 = require("@nestjs/config");
 var CloudinaryProvider = {
@@ -2221,7 +2221,7 @@ var CloudinaryProvider = {
   inject: [import_config4.ConfigService]
 };
 
-// src/common/cloudinary/cloudinary.module.ts
+// apps/api/src/common/cloudinary/cloudinary.module.ts
 var __decorate18 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -2245,7 +2245,7 @@ CloudinaryModule = __decorate18([
   })
 ], CloudinaryModule);
 
-// src/employees/employees.module.ts
+// apps/api/src/employees/employees.module.ts
 var __decorate19 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -2284,7 +2284,7 @@ EmployeesModule = __decorate19([
   })
 ], EmployeesModule);
 
-// src/users/users.module.ts
+// apps/api/src/users/users.module.ts
 var __decorate20 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -2322,16 +2322,16 @@ UsersModule = __decorate20([
   })
 ], UsersModule);
 
-// src/auth/auth.module.ts
+// apps/api/src/auth/auth.module.ts
 var import_common23 = require("@nestjs/common");
 var import_config7 = require("@nestjs/config");
 var import_jwt2 = require("@nestjs/jwt");
 var import_passport3 = require("@nestjs/passport");
 
-// src/auth/controllers/auth.controller.ts
+// apps/api/src/auth/controllers/auth.controller.ts
 var import_common21 = require("@nestjs/common");
 
-// src/auth/services/auth.service.ts
+// apps/api/src/auth/services/auth.service.ts
 var import_common19 = require("@nestjs/common");
 var import_jwt = require("@nestjs/jwt");
 var import_config5 = require("@nestjs/config");
@@ -2546,7 +2546,7 @@ AuthService = __decorate21([
   __metadata14("design:paramtypes", [typeof (_a13 = typeof UsersService !== "undefined" && UsersService) === "function" ? _a13 : Object, typeof (_b7 = typeof import_jwt.JwtService !== "undefined" && import_jwt.JwtService) === "function" ? _b7 : Object, typeof (_c6 = typeof import_config5.ConfigService !== "undefined" && import_config5.ConfigService) === "function" ? _c6 : Object, typeof (_d5 = typeof MailService !== "undefined" && MailService) === "function" ? _d5 : Object, typeof (_e3 = typeof EmployeesRepository !== "undefined" && EmployeesRepository) === "function" ? _e3 : Object])
 ], AuthService);
 
-// src/auth/dto/login.dto.ts
+// apps/api/src/auth/dto/login.dto.ts
 var import_class_validator3 = require("class-validator");
 var __decorate22 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -2573,7 +2573,7 @@ __decorate22([
   __metadata15("design:type", String)
 ], LoginDto.prototype, "password", void 0);
 
-// src/auth/dto/refresh-token.dto.ts
+// apps/api/src/auth/dto/refresh-token.dto.ts
 var import_class_validator4 = require("class-validator");
 var __decorate23 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -2595,10 +2595,10 @@ __decorate23([
   __metadata16("design:type", String)
 ], RefreshTokenDto.prototype, "refreshToken", void 0);
 
-// src/auth/dto/register.dto.ts
+// apps/api/src/auth/dto/register.dto.ts
 var import_class_validator5 = require("class-validator");
 
-// src/auth/enums/role.enum.ts
+// apps/api/src/auth/enums/role.enum.ts
 var Role2;
 (function(Role3) {
   Role3["ADMIN"] = "ADMIN";
@@ -2613,7 +2613,7 @@ var Role2;
   Role3["STUDENT"] = "STUDENT";
 })(Role2 || (Role2 = {}));
 
-// src/auth/dto/register.dto.ts
+// apps/api/src/auth/dto/register.dto.ts
 var __decorate24 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -2668,14 +2668,14 @@ __decorate24([
   __metadata17("design:type", typeof (_a14 = typeof Role2 !== "undefined" && Role2) === "function" ? _a14 : Object)
 ], RegisterDto.prototype, "role", void 0);
 
-// src/auth/decorators/current-user.decorator.ts
+// apps/api/src/auth/decorators/current-user.decorator.ts
 var import_common20 = require("@nestjs/common");
 var CurrentUser = (0, import_common20.createParamDecorator)((_data, ctx) => {
   const request = ctx.switchToHttp().getRequest();
   return request.user;
 });
 
-// src/auth/controllers/auth.controller.ts
+// apps/api/src/auth/controllers/auth.controller.ts
 var __decorate25 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -2791,7 +2791,7 @@ AuthController = __decorate25([
   __metadata18("design:paramtypes", [typeof (_a15 = typeof AuthService !== "undefined" && AuthService) === "function" ? _a15 : Object])
 ], AuthController);
 
-// src/auth/strategies/jwt.strategy.ts
+// apps/api/src/auth/strategies/jwt.strategy.ts
 var import_common22 = require("@nestjs/common");
 var import_config6 = require("@nestjs/config");
 var import_passport2 = require("@nestjs/passport");
@@ -2832,7 +2832,7 @@ JwtStrategy = __decorate26([
   __metadata19("design:paramtypes", [typeof (_a16 = typeof import_config6.ConfigService !== "undefined" && import_config6.ConfigService) === "function" ? _a16 : Object])
 ], JwtStrategy);
 
-// src/auth/auth.module.ts
+// apps/api/src/auth/auth.module.ts
 var __decorate27 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -2884,15 +2884,15 @@ AuthModule = __decorate27([
   })
 ], AuthModule);
 
-// src/dashboard/dashboard.module.ts
+// apps/api/src/dashboard/dashboard.module.ts
 var import_common27 = require("@nestjs/common");
 var import_mongoose18 = require("@nestjs/mongoose");
 
-// src/projects/schemas/project.schema.ts
+// apps/api/src/projects/schemas/project.schema.ts
 var import_mongoose12 = require("@nestjs/mongoose");
 var import_mongoose13 = require("mongoose");
 
-// src/projects/enums/project-priority.enum.ts
+// apps/api/src/projects/enums/project-priority.enum.ts
 var ProjectPriority;
 (function(ProjectPriority2) {
   ProjectPriority2["LOW"] = "Low";
@@ -2901,7 +2901,7 @@ var ProjectPriority;
   ProjectPriority2["CRITICAL"] = "Critical";
 })(ProjectPriority || (ProjectPriority = {}));
 
-// src/projects/enums/project-status.enum.ts
+// apps/api/src/projects/enums/project-status.enum.ts
 var ProjectStatus;
 (function(ProjectStatus2) {
   ProjectStatus2["PLANNING"] = "Planning";
@@ -2910,7 +2910,7 @@ var ProjectStatus;
   ProjectStatus2["COMPLETED"] = "Completed";
 })(ProjectStatus || (ProjectStatus = {}));
 
-// src/projects/schemas/project.schema.ts
+// apps/api/src/projects/schemas/project.schema.ts
 var __decorate28 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -3027,11 +3027,11 @@ Project = __decorate28([
 ], Project);
 var ProjectSchema = import_mongoose12.SchemaFactory.createForClass(Project);
 
-// src/tasks/schemas/task.schema.ts
+// apps/api/src/tasks/schemas/task.schema.ts
 var import_mongoose14 = require("@nestjs/mongoose");
 var import_mongoose15 = require("mongoose");
 
-// src/tasks/enums/task-priority.enum.ts
+// apps/api/src/tasks/enums/task-priority.enum.ts
 var TaskPriority;
 (function(TaskPriority2) {
   TaskPriority2["LOW"] = "Low";
@@ -3040,7 +3040,7 @@ var TaskPriority;
   TaskPriority2["CRITICAL"] = "Critical";
 })(TaskPriority || (TaskPriority = {}));
 
-// src/tasks/enums/task-status.enum.ts
+// apps/api/src/tasks/enums/task-status.enum.ts
 var TaskStatus;
 (function(TaskStatus2) {
   TaskStatus2["TODO"] = "Todo";
@@ -3049,7 +3049,7 @@ var TaskStatus;
   TaskStatus2["COMPLETED"] = "Completed";
 })(TaskStatus || (TaskStatus = {}));
 
-// src/tasks/schemas/task.schema.ts
+// apps/api/src/tasks/schemas/task.schema.ts
 var __decorate29 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -3148,14 +3148,14 @@ Task = __decorate29([
 ], Task);
 var TaskSchema = import_mongoose14.SchemaFactory.createForClass(Task);
 
-// src/dashboard/controllers/dashboard.controller.ts
+// apps/api/src/dashboard/controllers/dashboard.controller.ts
 var import_common26 = require("@nestjs/common");
 var import_swagger = require("@nestjs/swagger");
 
-// src/dashboard/services/dashboard.service.ts
+// apps/api/src/dashboard/services/dashboard.service.ts
 var import_common25 = require("@nestjs/common");
 
-// src/dashboard/repositories/dashboard.repository.ts
+// apps/api/src/dashboard/repositories/dashboard.repository.ts
 var import_common24 = require("@nestjs/common");
 var import_mongoose16 = require("@nestjs/mongoose");
 var import_mongoose17 = require("mongoose");
@@ -3287,7 +3287,7 @@ DashboardRepository = __decorate30([
   __metadata22("design:paramtypes", [typeof (_a19 = typeof import_mongoose17.Model !== "undefined" && import_mongoose17.Model) === "function" ? _a19 : Object, typeof (_b11 = typeof import_mongoose17.Model !== "undefined" && import_mongoose17.Model) === "function" ? _b11 : Object, typeof (_c10 = typeof import_mongoose17.Model !== "undefined" && import_mongoose17.Model) === "function" ? _c10 : Object])
 ], DashboardRepository);
 
-// src/dashboard/services/dashboard.service.ts
+// apps/api/src/dashboard/services/dashboard.service.ts
 var __decorate31 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -3334,7 +3334,7 @@ DashboardService = __decorate31([
   __metadata23("design:paramtypes", [typeof (_a20 = typeof DashboardRepository !== "undefined" && DashboardRepository) === "function" ? _a20 : Object])
 ], DashboardService);
 
-// src/dashboard/controllers/dashboard.controller.ts
+// apps/api/src/dashboard/controllers/dashboard.controller.ts
 var __decorate32 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -3378,7 +3378,7 @@ DashboardController = __decorate32([
   __metadata24("design:paramtypes", [typeof (_a21 = typeof DashboardService !== "undefined" && DashboardService) === "function" ? _a21 : Object])
 ], DashboardController);
 
-// src/dashboard/dashboard.module.ts
+// apps/api/src/dashboard/dashboard.module.ts
 var __decorate33 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -3422,15 +3422,15 @@ DashboardModule = __decorate33([
   })
 ], DashboardModule);
 
-// src/projects/projects.module.ts
+// apps/api/src/projects/projects.module.ts
 var import_common31 = require("@nestjs/common");
 var import_mongoose21 = require("@nestjs/mongoose");
 
-// src/projects/controllers/projects.controller.ts
+// apps/api/src/projects/controllers/projects.controller.ts
 var import_common30 = require("@nestjs/common");
 var import_swagger3 = require("@nestjs/swagger");
 
-// src/projects/dto/create-project.dto.ts
+// apps/api/src/projects/dto/create-project.dto.ts
 var import_class_validator6 = require("class-validator");
 var __decorate34 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -3492,7 +3492,7 @@ __decorate34([
   __metadata25("design:type", Array)
 ], CreateProjectDto.prototype, "members", void 0);
 
-// src/projects/dto/update-project.dto.ts
+// apps/api/src/projects/dto/update-project.dto.ts
 var import_swagger2 = require("@nestjs/swagger");
 var UpdateProjectDto = class extends (0, import_swagger2.PartialType)(CreateProjectDto) {
   static {
@@ -3500,7 +3500,7 @@ var UpdateProjectDto = class extends (0, import_swagger2.PartialType)(CreateProj
   }
 };
 
-// src/projects/dto/project-query.dto.ts
+// apps/api/src/projects/dto/project-query.dto.ts
 var import_class_validator7 = require("class-validator");
 var import_class_transformer3 = require("class-transformer");
 var __decorate35 = function(decorators, target, key, desc) {
@@ -3564,10 +3564,10 @@ __decorate35([
   __metadata26("design:type", String)
 ], ProjectQueryDto.prototype, "order", void 0);
 
-// src/projects/services/projects.service.ts
+// apps/api/src/projects/services/projects.service.ts
 var import_common29 = require("@nestjs/common");
 
-// src/projects/mappers/project.mapper.ts
+// apps/api/src/projects/mappers/project.mapper.ts
 var ProjectMapper = class {
   static {
     __name(this, "ProjectMapper");
@@ -3608,7 +3608,7 @@ var ProjectMapper = class {
   }
 };
 
-// src/projects/repositories/projects.repository.ts
+// apps/api/src/projects/repositories/projects.repository.ts
 var import_common28 = require("@nestjs/common");
 var import_mongoose19 = require("@nestjs/mongoose");
 var import_mongoose20 = require("mongoose");
@@ -3747,7 +3747,7 @@ ProjectsRepository = __decorate36([
   __metadata27("design:paramtypes", [typeof (_a24 = typeof import_mongoose20.Model !== "undefined" && import_mongoose20.Model) === "function" ? _a24 : Object])
 ], ProjectsRepository);
 
-// src/projects/services/projects.service.ts
+// apps/api/src/projects/services/projects.service.ts
 var __decorate37 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -3807,7 +3807,7 @@ ProjectsService = __decorate37([
   __metadata28("design:paramtypes", [typeof (_a25 = typeof ProjectsRepository !== "undefined" && ProjectsRepository) === "function" ? _a25 : Object])
 ], ProjectsService);
 
-// src/projects/controllers/projects.controller.ts
+// apps/api/src/projects/controllers/projects.controller.ts
 var __decorate38 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -3910,7 +3910,7 @@ ProjectsController = __decorate38([
   __metadata29("design:paramtypes", [typeof (_a26 = typeof ProjectsService !== "undefined" && ProjectsService) === "function" ? _a26 : Object])
 ], ProjectsController);
 
-// src/projects/projects.module.ts
+// apps/api/src/projects/projects.module.ts
 var __decorate39 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -3950,17 +3950,17 @@ ProjectsModule = __decorate39([
   })
 ], ProjectsModule);
 
-// src/tasks/tasks.module.ts
+// apps/api/src/tasks/tasks.module.ts
 var import_common36 = require("@nestjs/common");
 var import_mongoose24 = require("@nestjs/mongoose");
 
-// src/tasks/controllers/tasks.controller.ts
+// apps/api/src/tasks/controllers/tasks.controller.ts
 var import_common34 = require("@nestjs/common");
 
-// src/tasks/services/tasks.service.ts
+// apps/api/src/tasks/services/tasks.service.ts
 var import_common33 = require("@nestjs/common");
 
-// src/tasks/repositories/tasks.repository.ts
+// apps/api/src/tasks/repositories/tasks.repository.ts
 var import_common32 = require("@nestjs/common");
 var import_mongoose22 = require("@nestjs/mongoose");
 var import_mongoose23 = require("mongoose");
@@ -4079,7 +4079,7 @@ TaskRepository = __decorate40([
   __metadata30("design:paramtypes", [typeof (_a27 = typeof import_mongoose23.Model !== "undefined" && import_mongoose23.Model) === "function" ? _a27 : Object])
 ], TaskRepository);
 
-// src/tasks/services/tasks.service.ts
+// apps/api/src/tasks/services/tasks.service.ts
 var __decorate41 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -4168,7 +4168,7 @@ TaskService = __decorate41([
   __metadata31("design:paramtypes", [typeof (_a28 = typeof TaskRepository !== "undefined" && TaskRepository) === "function" ? _a28 : Object])
 ], TaskService);
 
-// src/tasks/dto/create-task.dto.ts
+// apps/api/src/tasks/dto/create-task.dto.ts
 var import_class_validator8 = require("class-validator");
 var __decorate42 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -4232,7 +4232,7 @@ __decorate42([
   __metadata32("design:type", String)
 ], CreateTaskDto.prototype, "dueDate", void 0);
 
-// src/tasks/dto/update-task.dto.ts
+// apps/api/src/tasks/dto/update-task.dto.ts
 var import_mapped_types2 = require("@nestjs/mapped-types");
 var UpdateTaskDto = class extends (0, import_mapped_types2.PartialType)(CreateTaskDto) {
   static {
@@ -4240,7 +4240,7 @@ var UpdateTaskDto = class extends (0, import_mapped_types2.PartialType)(CreateTa
   }
 };
 
-// src/tasks/dto/task-filter.dto.ts
+// apps/api/src/tasks/dto/task-filter.dto.ts
 var import_class_validator9 = require("class-validator");
 var __decorate43 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -4301,7 +4301,7 @@ __decorate43([
   __metadata33("design:type", String)
 ], TaskFilterDto.prototype, "limit", void 0);
 
-// src/tasks/controllers/tasks.controller.ts
+// apps/api/src/tasks/controllers/tasks.controller.ts
 var __decorate44 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -4402,7 +4402,7 @@ TaskController = __decorate44([
   __metadata34("design:paramtypes", [typeof (_a31 = typeof TaskService !== "undefined" && TaskService) === "function" ? _a31 : Object])
 ], TaskController);
 
-// src/tasks/mappers/tasks.mapper.ts
+// apps/api/src/tasks/mappers/tasks.mapper.ts
 var import_common35 = require("@nestjs/common");
 var __decorate45 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -4440,7 +4440,7 @@ TasksMapper = __decorate45([
   (0, import_common35.Injectable)()
 ], TasksMapper);
 
-// src/tasks/tasks.module.ts
+// apps/api/src/tasks/tasks.module.ts
 var __decorate46 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -4475,7 +4475,7 @@ TaskModule = __decorate46([
   })
 ], TaskModule);
 
-// src/common/middleware/logger.middleware.ts
+// apps/api/src/common/middleware/logger.middleware.ts
 var import_common37 = require("@nestjs/common");
 var __decorate47 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -4500,15 +4500,15 @@ LoggerMiddleware = __decorate47([
   (0, import_common37.Injectable)()
 ], LoggerMiddleware);
 
-// src/attendance/attendance.module.ts
+// apps/api/src/attendance/attendance.module.ts
 var import_common42 = require("@nestjs/common");
 var import_mongoose29 = require("@nestjs/mongoose");
 
-// src/attendance/schemas/attendance.schema.ts
+// apps/api/src/attendance/schemas/attendance.schema.ts
 var import_mongoose25 = require("@nestjs/mongoose");
 var import_mongoose26 = require("mongoose");
 
-// src/attendance/enums/attendance-status.enum.ts
+// apps/api/src/attendance/enums/attendance-status.enum.ts
 var AttendanceStatus;
 (function(AttendanceStatus2) {
   AttendanceStatus2["PRESENT"] = "Present";
@@ -4517,7 +4517,7 @@ var AttendanceStatus;
   AttendanceStatus2["LEAVE"] = "Leave";
 })(AttendanceStatus || (AttendanceStatus = {}));
 
-// src/attendance/schemas/attendance.schema.ts
+// apps/api/src/attendance/schemas/attendance.schema.ts
 var __decorate48 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -4590,13 +4590,13 @@ Attendance = __decorate48([
 ], Attendance);
 var AttendanceSchema = import_mongoose25.SchemaFactory.createForClass(Attendance);
 
-// src/attendance/controllers/attendance.controller.ts
+// apps/api/src/attendance/controllers/attendance.controller.ts
 var import_common40 = require("@nestjs/common");
 
-// src/attendance/services/attendance.service.ts
+// apps/api/src/attendance/services/attendance.service.ts
 var import_common39 = require("@nestjs/common");
 
-// src/attendance/repositories/attendance.repository.ts
+// apps/api/src/attendance/repositories/attendance.repository.ts
 var import_common38 = require("@nestjs/common");
 var import_mongoose27 = require("@nestjs/mongoose");
 var import_mongoose28 = require("mongoose");
@@ -4719,7 +4719,7 @@ AttendanceRepository = __decorate49([
   __metadata36("design:paramtypes", [typeof (_a33 = typeof import_mongoose28.Model !== "undefined" && import_mongoose28.Model) === "function" ? _a33 : Object])
 ], AttendanceRepository);
 
-// src/attendance/services/attendance.service.ts
+// apps/api/src/attendance/services/attendance.service.ts
 var __decorate50 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -4796,7 +4796,7 @@ AttendanceService = __decorate50([
   __metadata37("design:paramtypes", [typeof (_a34 = typeof AttendanceRepository !== "undefined" && AttendanceRepository) === "function" ? _a34 : Object])
 ], AttendanceService);
 
-// src/attendance/dto/create-attendance.dto.ts
+// apps/api/src/attendance/dto/create-attendance.dto.ts
 var import_class_validator10 = require("class-validator");
 var __decorate51 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -4841,7 +4841,7 @@ __decorate51([
   __metadata38("design:type", typeof (_a35 = typeof AttendanceStatus !== "undefined" && AttendanceStatus) === "function" ? _a35 : Object)
 ], CreateAttendanceDto.prototype, "status", void 0);
 
-// src/attendance/dto/update-attendance.dto.ts
+// apps/api/src/attendance/dto/update-attendance.dto.ts
 var import_mapped_types3 = require("@nestjs/mapped-types");
 var UpdateAttendanceDto = class extends (0, import_mapped_types3.PartialType)(CreateAttendanceDto) {
   static {
@@ -4849,7 +4849,7 @@ var UpdateAttendanceDto = class extends (0, import_mapped_types3.PartialType)(Cr
   }
 };
 
-// src/attendance/dto/attendance-filter.dto.ts
+// apps/api/src/attendance/dto/attendance-filter.dto.ts
 var import_class_validator11 = require("class-validator");
 var __decorate52 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -4909,7 +4909,7 @@ __decorate52([
   __metadata39("design:type", String)
 ], AttendanceFilterDto.prototype, "limit", void 0);
 
-// src/attendance/controllers/attendance.controller.ts
+// apps/api/src/attendance/controllers/attendance.controller.ts
 var __decorate53 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -5004,7 +5004,7 @@ AttendanceController = __decorate53([
   __metadata40("design:paramtypes", [typeof (_a37 = typeof AttendanceService !== "undefined" && AttendanceService) === "function" ? _a37 : Object])
 ], AttendanceController);
 
-// src/attendance/mapper/attendance.mapper.ts
+// apps/api/src/attendance/mapper/attendance.mapper.ts
 var import_common41 = require("@nestjs/common");
 var __decorate54 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -5040,7 +5040,7 @@ AttendanceMapper = __decorate54([
   (0, import_common41.Injectable)()
 ], AttendanceMapper);
 
-// src/attendance/attendance.module.ts
+// apps/api/src/attendance/attendance.module.ts
 var __decorate55 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -5081,15 +5081,15 @@ AttendanceModule = __decorate55([
   })
 ], AttendanceModule);
 
-// src/calender/calender.module.ts
+// apps/api/src/calender/calender.module.ts
 var import_common47 = require("@nestjs/common");
 var import_mongoose35 = require("@nestjs/mongoose");
 
-// src/calender/schemas/calendar-event.schema.ts
+// apps/api/src/calender/schemas/calendar-event.schema.ts
 var import_mongoose30 = require("@nestjs/mongoose");
 var import_mongoose31 = require("mongoose");
 
-// src/calender/enums/calendar-event-type.enum.ts
+// apps/api/src/calender/enums/calendar-event-type.enum.ts
 var CalendarEventType;
 (function(CalendarEventType2) {
   CalendarEventType2["MEETING"] = "Meeting";
@@ -5101,7 +5101,7 @@ var CalendarEventType;
   CalendarEventType2["DEADLINE"] = "Deadline";
 })(CalendarEventType || (CalendarEventType = {}));
 
-// src/calender/schemas/calendar-event.schema.ts
+// apps/api/src/calender/schemas/calendar-event.schema.ts
 var __decorate56 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -5209,14 +5209,14 @@ CalendarEvent = __decorate56([
 ], CalendarEvent);
 var CalendarEventSchema = import_mongoose30.SchemaFactory.createForClass(CalendarEvent);
 
-// src/calender/controller/calendar.controller.ts
+// apps/api/src/calender/controller/calendar.controller.ts
 var import_common46 = require("@nestjs/common");
 
-// src/calender/service/calendar.service.ts
+// apps/api/src/calender/service/calendar.service.ts
 var import_common45 = require("@nestjs/common");
 var import_mongoose34 = require("mongoose");
 
-// src/calender/repository/calendar.repository.ts
+// apps/api/src/calender/repository/calendar.repository.ts
 var import_common43 = require("@nestjs/common");
 var import_mongoose32 = require("@nestjs/mongoose");
 var import_mongoose33 = require("mongoose");
@@ -5350,7 +5350,7 @@ CalendarRepository = __decorate57([
   __metadata42("design:paramtypes", [typeof (_a39 = typeof import_mongoose33.Model !== "undefined" && import_mongoose33.Model) === "function" ? _a39 : Object])
 ], CalendarRepository);
 
-// src/calender/mapper/calendar.mapper.ts
+// apps/api/src/calender/mapper/calendar.mapper.ts
 var import_common44 = require("@nestjs/common");
 var __decorate58 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -5401,7 +5401,7 @@ CalendarMapper = __decorate58([
   (0, import_common44.Injectable)()
 ], CalendarMapper);
 
-// src/calender/service/calendar.service.ts
+// apps/api/src/calender/service/calendar.service.ts
 var __decorate59 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -5515,7 +5515,7 @@ CalendarService = __decorate59([
   __metadata43("design:paramtypes", [typeof (_a40 = typeof CalendarRepository !== "undefined" && CalendarRepository) === "function" ? _a40 : Object, typeof (_b21 = typeof CalendarMapper !== "undefined" && CalendarMapper) === "function" ? _b21 : Object])
 ], CalendarService);
 
-// src/calender/dto/create-calendar-event.dto.ts
+// apps/api/src/calender/dto/create-calendar-event.dto.ts
 var import_class_validator12 = require("class-validator");
 var __decorate60 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -5586,7 +5586,7 @@ __decorate60([
   __metadata44("design:type", String)
 ], CreateCalendarEventDto.prototype, "color", void 0);
 
-// src/calender/dto/update-calendar-event.dto.ts
+// apps/api/src/calender/dto/update-calendar-event.dto.ts
 var import_mapped_types4 = require("@nestjs/mapped-types");
 var UpdateCalendarEventDto = class extends (0, import_mapped_types4.PartialType)(CreateCalendarEventDto) {
   static {
@@ -5594,7 +5594,7 @@ var UpdateCalendarEventDto = class extends (0, import_mapped_types4.PartialType)
   }
 };
 
-// src/calender/dto/calendar-filter.dto.ts
+// apps/api/src/calender/dto/calendar-filter.dto.ts
 var import_class_validator13 = require("class-validator");
 var __decorate61 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -5648,7 +5648,7 @@ __decorate61([
   __metadata45("design:type", String)
 ], CalendarFilterDto.prototype, "order", void 0);
 
-// src/calender/controller/calendar.controller.ts
+// apps/api/src/calender/controller/calendar.controller.ts
 var __decorate62 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -5752,7 +5752,7 @@ CalendarController = __decorate62([
   __metadata46("design:paramtypes", [typeof (_a43 = typeof CalendarService !== "undefined" && CalendarService) === "function" ? _a43 : Object])
 ], CalendarController);
 
-// src/calender/calender.module.ts
+// apps/api/src/calender/calender.module.ts
 var __decorate63 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -5789,36 +5789,36 @@ CalendarModule = __decorate63([
   })
 ], CalendarModule);
 
-// src/chat/chat.module.ts
+// apps/api/src/chat/chat.module.ts
 var import_common53 = require("@nestjs/common");
 var import_mongoose44 = require("@nestjs/mongoose");
 var import_platform_express3 = require("@nestjs/platform-express");
 
-// src/chat/controller/chat.controller.ts
+// apps/api/src/chat/controller/chat.controller.ts
 var import_common52 = require("@nestjs/common");
 var import_platform_express2 = require("@nestjs/platform-express");
 var import_swagger4 = require("@nestjs/swagger");
 
-// src/chat/service/chat.service.ts
+// apps/api/src/chat/service/chat.service.ts
 var import_common51 = require("@nestjs/common");
 
-// src/chat/repository/chat.repository.ts
+// apps/api/src/chat/repository/chat.repository.ts
 var import_common48 = require("@nestjs/common");
 var import_mongoose40 = require("@nestjs/mongoose");
 var import_mongoose41 = require("mongoose");
 
-// src/chat/schema/conversation.schema.ts
+// apps/api/src/chat/schema/conversation.schema.ts
 var import_mongoose36 = require("@nestjs/mongoose");
 var import_mongoose37 = require("mongoose");
 
-// src/chat/enums/conversation-type.enum.ts
+// apps/api/src/chat/enums/conversation-type.enum.ts
 var ConversationType;
 (function(ConversationType2) {
   ConversationType2["DIRECT"] = "DIRECT";
   ConversationType2["GROUP"] = "GROUP";
 })(ConversationType || (ConversationType = {}));
 
-// src/chat/schema/conversation.schema.ts
+// apps/api/src/chat/schema/conversation.schema.ts
 var __decorate64 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -5898,11 +5898,11 @@ ConversationSchema.index({
   type: 1
 });
 
-// src/chat/schema/message.schema.ts
+// apps/api/src/chat/schema/message.schema.ts
 var import_mongoose38 = require("@nestjs/mongoose");
 var import_mongoose39 = require("mongoose");
 
-// src/chat/enums/message-status.enum.ts
+// apps/api/src/chat/enums/message-status.enum.ts
 var MessageType;
 (function(MessageType2) {
   MessageType2["TEXT"] = "TEXT";
@@ -5920,7 +5920,7 @@ var CallLogStatus;
   CallLogStatus2["DECLINED"] = "DECLINED";
 })(CallLogStatus || (CallLogStatus = {}));
 
-// src/chat/schema/message.schema.ts
+// apps/api/src/chat/schema/message.schema.ts
 var __decorate65 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -6141,7 +6141,7 @@ MessageSchema.index({
   read: 1
 });
 
-// src/chat/repository/chat.repository.ts
+// apps/api/src/chat/repository/chat.repository.ts
 var __decorate66 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -6391,7 +6391,7 @@ ChatRepository = __decorate66([
   __metadata49("design:paramtypes", [typeof (_a46 = typeof import_mongoose41.Model !== "undefined" && import_mongoose41.Model) === "function" ? _a46 : Object, typeof (_b25 = typeof import_mongoose41.Model !== "undefined" && import_mongoose41.Model) === "function" ? _b25 : Object])
 ], ChatRepository);
 
-// src/chat/mapper/chat.mapper.ts
+// apps/api/src/chat/mapper/chat.mapper.ts
 var import_common49 = require("@nestjs/common");
 var __decorate67 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -6477,7 +6477,7 @@ ChatMapper = __decorate67([
   (0, import_common49.Injectable)()
 ], ChatMapper);
 
-// src/chat/gateway/chat.gateway.ts
+// apps/api/src/chat/gateway/chat.gateway.ts
 var import_websockets = require("@nestjs/websockets");
 var import_socket = require("socket.io");
 var import_mongoose42 = require("mongoose");
@@ -7086,7 +7086,7 @@ ChatGateway = __decorate68([
   __metadata50("design:paramtypes", [typeof (_a47 = typeof ChatRepository !== "undefined" && ChatRepository) === "function" ? _a47 : Object, typeof (_b26 = typeof ChatMapper !== "undefined" && ChatMapper) === "function" ? _b26 : Object])
 ], ChatGateway);
 
-// src/chat/service/chat.service.ts
+// apps/api/src/chat/service/chat.service.ts
 var import_mongoose43 = require("mongoose");
 var __decorate69 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -7311,7 +7311,7 @@ ChatService = __decorate69([
   __metadata51("design:paramtypes", [typeof (_a48 = typeof ChatRepository !== "undefined" && ChatRepository) === "function" ? _a48 : Object, typeof (_b27 = typeof EmployeesRepository !== "undefined" && EmployeesRepository) === "function" ? _b27 : Object, typeof (_c18 = typeof ChatMapper !== "undefined" && ChatMapper) === "function" ? _c18 : Object, typeof (_d15 = typeof ChatGateway !== "undefined" && ChatGateway) === "function" ? _d15 : Object, typeof (_e8 = typeof CloudinaryService !== "undefined" && CloudinaryService) === "function" ? _e8 : Object])
 ], ChatService);
 
-// src/chat/dto/conversation-filter.dto.ts
+// apps/api/src/chat/dto/conversation-filter.dto.ts
 var import_class_transformer4 = require("class-transformer");
 var import_class_validator14 = require("class-validator");
 var __decorate70 = function(decorators, target, key, desc) {
@@ -7352,7 +7352,7 @@ __decorate70([
   __metadata52("design:type", Object)
 ], ConversationFilterDto.prototype, "limit", void 0);
 
-// src/chat/dto/message-filter.dto.ts
+// apps/api/src/chat/dto/message-filter.dto.ts
 var import_class_transformer5 = require("class-transformer");
 var import_class_validator15 = require("class-validator");
 var __decorate71 = function(decorators, target, key, desc) {
@@ -7387,7 +7387,7 @@ __decorate71([
   __metadata53("design:type", Object)
 ], MessageFilterDto.prototype, "limit", void 0);
 
-// src/chat/dto/create-conversation.dto.ts
+// apps/api/src/chat/dto/create-conversation.dto.ts
 var import_class_validator16 = require("class-validator");
 var __decorate72 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -7409,7 +7409,7 @@ __decorate72([
   __metadata54("design:type", String)
 ], CreateConversationDto.prototype, "participantId", void 0);
 
-// src/chat/dto/update-message.dto.ts
+// apps/api/src/chat/dto/update-message.dto.ts
 var import_class_validator17 = require("class-validator");
 var __decorate73 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -7432,7 +7432,7 @@ __decorate73([
   __metadata55("design:type", String)
 ], UpdateMessageDto.prototype, "content", void 0);
 
-// src/chat/controller/chat.controller.ts
+// apps/api/src/chat/controller/chat.controller.ts
 var __decorate74 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -7590,7 +7590,7 @@ ChatController = __decorate74([
   __metadata56("design:paramtypes", [typeof (_a49 = typeof ChatService !== "undefined" && ChatService) === "function" ? _a49 : Object])
 ], ChatController);
 
-// src/chat/chat.module.ts
+// apps/api/src/chat/chat.module.ts
 var __decorate75 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -7640,28 +7640,28 @@ ChatModule = __decorate75([
   })
 ], ChatModule);
 
-// src/files/files.module.ts
+// apps/api/src/files/files.module.ts
 var import_common58 = require("@nestjs/common");
 var import_mongoose50 = require("@nestjs/mongoose");
 
-// src/files/controllers/files.controller.ts
+// apps/api/src/files/controllers/files.controller.ts
 var import_common57 = require("@nestjs/common");
 var import_platform_express4 = require("@nestjs/platform-express");
 
-// src/files/services/files.service.ts
+// apps/api/src/files/services/files.service.ts
 var import_common56 = require("@nestjs/common");
 var import_mongoose49 = require("mongoose");
 
-// src/files/repository/files.repository.ts
+// apps/api/src/files/repository/files.repository.ts
 var import_common54 = require("@nestjs/common");
 var import_mongoose47 = require("@nestjs/mongoose");
 var import_mongoose48 = require("mongoose");
 
-// src/files/schemas/file.schema.ts
+// apps/api/src/files/schemas/file.schema.ts
 var import_mongoose45 = require("@nestjs/mongoose");
 var import_mongoose46 = require("mongoose");
 
-// src/files/enums/file-type.enum.ts
+// apps/api/src/files/enums/file-type.enum.ts
 var FileType;
 (function(FileType2) {
   FileType2["FOLDER"] = "folder";
@@ -7674,7 +7674,7 @@ var FileType;
   FileType2["OTHER"] = "other";
 })(FileType || (FileType = {}));
 
-// src/files/schemas/file.schema.ts
+// apps/api/src/files/schemas/file.schema.ts
 var __decorate76 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -7857,7 +7857,7 @@ FileSchema.index({
   name: "text"
 });
 
-// src/files/repository/files.repository.ts
+// apps/api/src/files/repository/files.repository.ts
 var __decorate77 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -8006,7 +8006,7 @@ FilesRepository = __decorate77([
   __metadata58("design:paramtypes", [typeof (_a51 = typeof import_mongoose48.Model !== "undefined" && import_mongoose48.Model) === "function" ? _a51 : Object])
 ], FilesRepository);
 
-// src/files/mapper/files.mapper.ts
+// apps/api/src/files/mapper/files.mapper.ts
 var import_common55 = require("@nestjs/common");
 var __decorate78 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -8114,7 +8114,7 @@ FilesMapper = __decorate78([
   (0, import_common55.Injectable)()
 ], FilesMapper);
 
-// src/files/services/files.service.ts
+// apps/api/src/files/services/files.service.ts
 var __decorate79 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -8359,7 +8359,7 @@ FilesService = __decorate79([
   __metadata59("design:paramtypes", [typeof (_a52 = typeof FilesRepository !== "undefined" && FilesRepository) === "function" ? _a52 : Object, typeof (_b29 = typeof EmployeesRepository !== "undefined" && EmployeesRepository) === "function" ? _b29 : Object, typeof (_c21 = typeof FilesMapper !== "undefined" && FilesMapper) === "function" ? _c21 : Object, typeof (_d18 = typeof CloudinaryService !== "undefined" && CloudinaryService) === "function" ? _d18 : Object])
 ], FilesService);
 
-// src/files/dto/file-query.dto.ts
+// apps/api/src/files/dto/file-query.dto.ts
 var import_class_validator18 = require("class-validator");
 var import_class_transformer6 = require("class-transformer");
 var import_class_validator19 = require("class-validator");
@@ -8418,7 +8418,7 @@ __decorate80([
   __metadata60("design:type", String)
 ], FileQueryDto.prototype, "favorite", void 0);
 
-// src/files/dto/create-folder.dto.ts
+// apps/api/src/files/dto/create-folder.dto.ts
 var import_class_validator20 = require("class-validator");
 var __decorate81 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -8447,7 +8447,7 @@ __decorate81([
   __metadata61("design:type", String)
 ], CreateFolderDto.prototype, "parentFolder", void 0);
 
-// src/files/dto/upload-file.dto.ts
+// apps/api/src/files/dto/upload-file.dto.ts
 var import_class_validator21 = require("class-validator");
 var __decorate82 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -8481,7 +8481,7 @@ __decorate82([
   __metadata62("design:type", String)
 ], UploadFileDto.prototype, "parentFolder", void 0);
 
-// src/files/dto/rename-file.dto.ts
+// apps/api/src/files/dto/rename-file.dto.ts
 var import_class_validator22 = require("class-validator");
 var __decorate83 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -8504,7 +8504,7 @@ __decorate83([
   __metadata63("design:type", String)
 ], RenameFileDto.prototype, "name", void 0);
 
-// src/files/dto/move-file.dto.ts
+// apps/api/src/files/dto/move-file.dto.ts
 var import_class_validator23 = require("class-validator");
 var __decorate84 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -8527,7 +8527,7 @@ __decorate84([
   __metadata64("design:type", String)
 ], MoveFileDto.prototype, "parentFolder", void 0);
 
-// src/files/dto/share-file.dto.ts
+// apps/api/src/files/dto/share-file.dto.ts
 var import_class_validator24 = require("class-validator");
 var __decorate85 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -8553,7 +8553,7 @@ __decorate85([
   __metadata65("design:type", Array)
 ], ShareFileDto.prototype, "employeeIds", void 0);
 
-// src/files/controllers/files.controller.ts
+// apps/api/src/files/controllers/files.controller.ts
 var __decorate86 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -8707,7 +8707,7 @@ FilesController = __decorate86([
   __metadata66("design:paramtypes", [typeof (_a55 = typeof FilesService !== "undefined" && FilesService) === "function" ? _a55 : Object])
 ], FilesController);
 
-// src/files/files.module.ts
+// apps/api/src/files/files.module.ts
 var __decorate87 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -8747,18 +8747,18 @@ FilesModule = __decorate87([
   })
 ], FilesModule);
 
-// src/reports/reports.module.ts
+// apps/api/src/reports/reports.module.ts
 var import_common64 = require("@nestjs/common");
 var import_mongoose53 = require("@nestjs/mongoose");
 
-// src/reports/controllers/reports.controller.ts
+// apps/api/src/reports/controllers/reports.controller.ts
 var import_common63 = require("@nestjs/common");
 var import_express = __toESM(require("express"));
 
-// src/reports/services/reports.service.ts
+// apps/api/src/reports/services/reports.service.ts
 var import_common60 = require("@nestjs/common");
 
-// src/reports/repositories/reports.repository.ts
+// apps/api/src/reports/repositories/reports.repository.ts
 var import_common59 = require("@nestjs/common");
 var import_mongoose51 = require("@nestjs/mongoose");
 var import_mongoose52 = require("mongoose");
@@ -9373,7 +9373,7 @@ ReportsRepository = __decorate88([
   __metadata67("design:paramtypes", [typeof (_a56 = typeof import_mongoose52.Model !== "undefined" && import_mongoose52.Model) === "function" ? _a56 : Object, typeof (_b31 = typeof import_mongoose52.Model !== "undefined" && import_mongoose52.Model) === "function" ? _b31 : Object, typeof (_c23 = typeof import_mongoose52.Model !== "undefined" && import_mongoose52.Model) === "function" ? _c23 : Object, typeof (_d20 = typeof import_mongoose52.Model !== "undefined" && import_mongoose52.Model) === "function" ? _d20 : Object])
 ], ReportsRepository);
 
-// src/reports/services/reports.service.ts
+// apps/api/src/reports/services/reports.service.ts
 var __decorate89 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -9407,7 +9407,7 @@ ReportsService = __decorate89([
   __metadata68("design:paramtypes", [typeof (_a57 = typeof ReportsRepository !== "undefined" && ReportsRepository) === "function" ? _a57 : Object])
 ], ReportsService);
 
-// src/reports/services/reports-export.service.ts
+// apps/api/src/reports/services/reports-export.service.ts
 var import_common61 = require("@nestjs/common");
 var import_exceljs = __toESM(require("exceljs"));
 var import_pdfkit = __toESM(require("pdfkit"));
@@ -9663,7 +9663,7 @@ ReportsExportService = __decorate90([
   __metadata69("design:paramtypes", [typeof (_a58 = typeof ReportsRepository !== "undefined" && ReportsRepository) === "function" ? _a58 : Object])
 ], ReportsExportService);
 
-// src/reports/guards/reports-access.guard.ts
+// apps/api/src/reports/guards/reports-access.guard.ts
 var import_common62 = require("@nestjs/common");
 var import_passport4 = require("@nestjs/passport");
 var __decorate91 = function(decorators, target, key, desc) {
@@ -9699,7 +9699,7 @@ ReportsAccessGuard = __decorate91([
   (0, import_common62.Injectable)()
 ], ReportsAccessGuard);
 
-// src/reports/controllers/reports.controller.ts
+// apps/api/src/reports/controllers/reports.controller.ts
 var __decorate92 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -9777,7 +9777,7 @@ ReportsController = __decorate92([
   __metadata70("design:paramtypes", [typeof (_a59 = typeof ReportsService !== "undefined" && ReportsService) === "function" ? _a59 : Object, typeof (_b32 = typeof ReportsExportService !== "undefined" && ReportsExportService) === "function" ? _b32 : Object])
 ], ReportsController);
 
-// src/reports/reports.module.ts
+// apps/api/src/reports/reports.module.ts
 var __decorate93 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -9823,23 +9823,23 @@ ReportsModule = __decorate93([
   })
 ], ReportsModule);
 
-// src/portfolio/portfolio.module.ts
+// apps/api/src/portfolio/portfolio.module.ts
 var import_common68 = require("@nestjs/common");
 var import_mongoose57 = require("@nestjs/mongoose");
 
-// src/portfolio/controllers/portfolio.controller.ts
+// apps/api/src/portfolio/controllers/portfolio.controller.ts
 var import_common67 = require("@nestjs/common");
 var import_platform_express5 = require("@nestjs/platform-express");
 
-// src/portfolio/services/portfolio.service.ts
+// apps/api/src/portfolio/services/portfolio.service.ts
 var import_common66 = require("@nestjs/common");
 
-// src/portfolio/repositories/portfolio.repository.ts
+// apps/api/src/portfolio/repositories/portfolio.repository.ts
 var import_common65 = require("@nestjs/common");
 var import_mongoose55 = require("@nestjs/mongoose");
 var import_mongoose56 = require("mongoose");
 
-// src/portfolio/schemas/portfolio.schema.ts
+// apps/api/src/portfolio/schemas/portfolio.schema.ts
 var import_mongoose54 = require("@nestjs/mongoose");
 var __decorate94 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -9871,7 +9871,7 @@ PortfolioContent = __decorate94([
 ], PortfolioContent);
 var PortfolioContentSchema = import_mongoose54.SchemaFactory.createForClass(PortfolioContent);
 
-// src/portfolio/repositories/portfolio.repository.ts
+// apps/api/src/portfolio/repositories/portfolio.repository.ts
 var __decorate95 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -9922,7 +9922,7 @@ PortfolioRepository = __decorate95([
   __metadata72("design:paramtypes", [typeof (_a61 = typeof import_mongoose56.Model !== "undefined" && import_mongoose56.Model) === "function" ? _a61 : Object])
 ], PortfolioRepository);
 
-// src/portfolio/services/portfolio.service.ts
+// apps/api/src/portfolio/services/portfolio.service.ts
 var __decorate96 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10002,7 +10002,7 @@ PortfolioService = __decorate96([
   __metadata73("design:paramtypes", [typeof (_a62 = typeof PortfolioRepository !== "undefined" && PortfolioRepository) === "function" ? _a62 : Object])
 ], PortfolioService);
 
-// src/portfolio/controllers/portfolio.controller.ts
+// apps/api/src/portfolio/controllers/portfolio.controller.ts
 var __decorate97 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10094,7 +10094,7 @@ PortfolioController = __decorate97([
   __metadata74("design:paramtypes", [typeof (_a63 = typeof PortfolioService !== "undefined" && PortfolioService) === "function" ? _a63 : Object, typeof (_b33 = typeof CloudinaryService !== "undefined" && CloudinaryService) === "function" ? _b33 : Object])
 ], PortfolioController);
 
-// src/portfolio/portfolio.module.ts
+// apps/api/src/portfolio/portfolio.module.ts
 var __decorate98 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10130,22 +10130,22 @@ PortfolioModule = __decorate98([
   })
 ], PortfolioModule);
 
-// src/settings/settings.module.ts
+// apps/api/src/settings/settings.module.ts
 var import_common72 = require("@nestjs/common");
 var import_mongoose61 = require("@nestjs/mongoose");
 
-// src/settings/controllers/settings.controller.ts
+// apps/api/src/settings/controllers/settings.controller.ts
 var import_common71 = require("@nestjs/common");
 
-// src/settings/services/settings.service.ts
+// apps/api/src/settings/services/settings.service.ts
 var import_common70 = require("@nestjs/common");
 
-// src/settings/repositories/settings.repository.ts
+// apps/api/src/settings/repositories/settings.repository.ts
 var import_common69 = require("@nestjs/common");
 var import_mongoose59 = require("@nestjs/mongoose");
 var import_mongoose60 = require("mongoose");
 
-// src/settings/schemas/user-settings.schema.ts
+// apps/api/src/settings/schemas/user-settings.schema.ts
 var import_mongoose58 = require("@nestjs/mongoose");
 var __decorate99 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -10187,7 +10187,7 @@ UserSettingsDoc = __decorate99([
 ], UserSettingsDoc);
 var UserSettingsSchema = import_mongoose58.SchemaFactory.createForClass(UserSettingsDoc);
 
-// src/settings/repositories/settings.repository.ts
+// apps/api/src/settings/repositories/settings.repository.ts
 var __decorate100 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10228,7 +10228,7 @@ SettingsRepository = __decorate100([
   __metadata76("design:paramtypes", [typeof (_a65 = typeof import_mongoose60.Model !== "undefined" && import_mongoose60.Model) === "function" ? _a65 : Object])
 ], SettingsRepository);
 
-// src/settings/services/settings.service.ts
+// apps/api/src/settings/services/settings.service.ts
 var __decorate101 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10274,7 +10274,7 @@ SettingsService = __decorate101([
   __metadata77("design:paramtypes", [typeof (_a66 = typeof SettingsRepository !== "undefined" && SettingsRepository) === "function" ? _a66 : Object])
 ], SettingsService);
 
-// src/settings/controllers/settings.controller.ts
+// apps/api/src/settings/controllers/settings.controller.ts
 var __decorate102 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10340,7 +10340,7 @@ SettingsController = __decorate102([
   __metadata78("design:paramtypes", [typeof (_a67 = typeof SettingsService !== "undefined" && SettingsService) === "function" ? _a67 : Object])
 ], SettingsController);
 
-// src/settings/settings.module.ts
+// apps/api/src/settings/settings.module.ts
 var __decorate103 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10375,22 +10375,22 @@ SettingsModule = __decorate103([
   })
 ], SettingsModule);
 
-// src/notifications/notifications.module.ts
+// apps/api/src/notifications/notifications.module.ts
 var import_common76 = require("@nestjs/common");
 var import_mongoose65 = require("@nestjs/mongoose");
 
-// src/notifications/controllers/notifications.controller.ts
+// apps/api/src/notifications/controllers/notifications.controller.ts
 var import_common75 = require("@nestjs/common");
 
-// src/notifications/services/notifications.service.ts
+// apps/api/src/notifications/services/notifications.service.ts
 var import_common74 = require("@nestjs/common");
 
-// src/notifications/repositories/notifications.repository.ts
+// apps/api/src/notifications/repositories/notifications.repository.ts
 var import_common73 = require("@nestjs/common");
 var import_mongoose63 = require("@nestjs/mongoose");
 var import_mongoose64 = require("mongoose");
 
-// src/notifications/schemas/notification.schema.ts
+// apps/api/src/notifications/schemas/notification.schema.ts
 var import_mongoose62 = require("@nestjs/mongoose");
 var __decorate104 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -10462,7 +10462,7 @@ NotificationDoc = __decorate104([
 ], NotificationDoc);
 var NotificationSchema = import_mongoose62.SchemaFactory.createForClass(NotificationDoc);
 
-// src/notifications/repositories/notifications.repository.ts
+// apps/api/src/notifications/repositories/notifications.repository.ts
 var __decorate105 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10511,7 +10511,7 @@ NotificationsRepository = __decorate105([
   __metadata80("design:paramtypes", [typeof (_a68 = typeof import_mongoose64.Model !== "undefined" && import_mongoose64.Model) === "function" ? _a68 : Object])
 ], NotificationsRepository);
 
-// src/notifications/services/notifications.service.ts
+// apps/api/src/notifications/services/notifications.service.ts
 var __decorate106 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10578,7 +10578,7 @@ NotificationsService = __decorate106([
   __metadata81("design:paramtypes", [typeof (_a69 = typeof NotificationsRepository !== "undefined" && NotificationsRepository) === "function" ? _a69 : Object])
 ], NotificationsService);
 
-// src/notifications/controllers/notifications.controller.ts
+// apps/api/src/notifications/controllers/notifications.controller.ts
 var __decorate107 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10651,7 +10651,7 @@ NotificationsController = __decorate107([
   __metadata82("design:paramtypes", [typeof (_a70 = typeof NotificationsService !== "undefined" && NotificationsService) === "function" ? _a70 : Object])
 ], NotificationsController);
 
-// src/notifications/notifications.module.ts
+// apps/api/src/notifications/notifications.module.ts
 var __decorate108 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10686,23 +10686,23 @@ NotificationsModule = __decorate108([
   })
 ], NotificationsModule);
 
-// src/updates/updates.module.ts
+// apps/api/src/updates/updates.module.ts
 var import_common80 = require("@nestjs/common");
 var import_mongoose69 = require("@nestjs/mongoose");
 
-// src/updates/controllers/updates.controller.ts
+// apps/api/src/updates/controllers/updates.controller.ts
 var import_common79 = require("@nestjs/common");
 var import_platform_express6 = require("@nestjs/platform-express");
 
-// src/updates/services/updates.service.ts
+// apps/api/src/updates/services/updates.service.ts
 var import_common78 = require("@nestjs/common");
 
-// src/updates/repositories/updates.repository.ts
+// apps/api/src/updates/repositories/updates.repository.ts
 var import_common77 = require("@nestjs/common");
 var import_mongoose67 = require("@nestjs/mongoose");
 var import_mongoose68 = require("mongoose");
 
-// src/updates/schemas/updates-content.schema.ts
+// apps/api/src/updates/schemas/updates-content.schema.ts
 var import_mongoose66 = require("@nestjs/mongoose");
 var __decorate109 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -10734,7 +10734,7 @@ UpdatesContent = __decorate109([
 ], UpdatesContent);
 var UpdatesContentSchema = import_mongoose66.SchemaFactory.createForClass(UpdatesContent);
 
-// src/updates/repositories/updates.repository.ts
+// apps/api/src/updates/repositories/updates.repository.ts
 var __decorate110 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10775,7 +10775,7 @@ UpdatesRepository = __decorate110([
   __metadata84("design:paramtypes", [typeof (_a72 = typeof import_mongoose68.Model !== "undefined" && import_mongoose68.Model) === "function" ? _a72 : Object])
 ], UpdatesRepository);
 
-// src/updates/services/updates.service.ts
+// apps/api/src/updates/services/updates.service.ts
 var __decorate111 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10832,7 +10832,7 @@ UpdatesService = __decorate111([
   __metadata85("design:paramtypes", [typeof (_a73 = typeof UpdatesRepository !== "undefined" && UpdatesRepository) === "function" ? _a73 : Object])
 ], UpdatesService);
 
-// src/updates/controllers/updates.controller.ts
+// apps/api/src/updates/controllers/updates.controller.ts
 var __decorate112 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10943,7 +10943,7 @@ UpdatesController = __decorate112([
   __metadata86("design:paramtypes", [typeof (_a74 = typeof UpdatesService !== "undefined" && UpdatesService) === "function" ? _a74 : Object, typeof (_b35 = typeof CloudinaryService !== "undefined" && CloudinaryService) === "function" ? _b35 : Object])
 ], UpdatesController);
 
-// src/updates/updates.module.ts
+// apps/api/src/updates/updates.module.ts
 var __decorate113 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -10979,22 +10979,22 @@ UpdatesModule = __decorate113([
   })
 ], UpdatesModule);
 
-// src/footer/footer.module.ts
+// apps/api/src/footer/footer.module.ts
 var import_common84 = require("@nestjs/common");
 var import_mongoose73 = require("@nestjs/mongoose");
 
-// src/footer/controllers/footer.controller.ts
+// apps/api/src/footer/controllers/footer.controller.ts
 var import_common83 = require("@nestjs/common");
 
-// src/footer/services/footer.service.ts
+// apps/api/src/footer/services/footer.service.ts
 var import_common82 = require("@nestjs/common");
 
-// src/footer/repositories/footer.repository.ts
+// apps/api/src/footer/repositories/footer.repository.ts
 var import_common81 = require("@nestjs/common");
 var import_mongoose71 = require("@nestjs/mongoose");
 var import_mongoose72 = require("mongoose");
 
-// src/footer/schemas/footer-content.schema.ts
+// apps/api/src/footer/schemas/footer-content.schema.ts
 var import_mongoose70 = require("@nestjs/mongoose");
 var __decorate114 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -11021,7 +11021,7 @@ FooterContentDoc = __decorate114([
 ], FooterContentDoc);
 var FooterContentSchema = import_mongoose70.SchemaFactory.createForClass(FooterContentDoc);
 
-// src/footer/repositories/footer.repository.ts
+// apps/api/src/footer/repositories/footer.repository.ts
 var __decorate115 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11059,7 +11059,7 @@ FooterRepository = __decorate115([
   __metadata88("design:paramtypes", [typeof (_a76 = typeof import_mongoose72.Model !== "undefined" && import_mongoose72.Model) === "function" ? _a76 : Object])
 ], FooterRepository);
 
-// src/footer/services/footer.service.ts
+// apps/api/src/footer/services/footer.service.ts
 var __decorate116 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11108,7 +11108,7 @@ FooterService = __decorate116([
   __metadata89("design:paramtypes", [typeof (_a77 = typeof FooterRepository !== "undefined" && FooterRepository) === "function" ? _a77 : Object])
 ], FooterService);
 
-// src/footer/controllers/footer.controller.ts
+// apps/api/src/footer/controllers/footer.controller.ts
 var __decorate117 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11161,7 +11161,7 @@ FooterController = __decorate117([
   __metadata90("design:paramtypes", [typeof (_a78 = typeof FooterService !== "undefined" && FooterService) === "function" ? _a78 : Object])
 ], FooterController);
 
-// src/footer/footer.module.ts
+// apps/api/src/footer/footer.module.ts
 var __decorate118 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11186,22 +11186,22 @@ FooterModule = __decorate118([
   })
 ], FooterModule);
 
-// src/newsletter/newsletter.module.ts
+// apps/api/src/newsletter/newsletter.module.ts
 var import_common88 = require("@nestjs/common");
 var import_mongoose77 = require("@nestjs/mongoose");
 
-// src/newsletter/newsletter.controller.ts
+// apps/api/src/newsletter/newsletter.controller.ts
 var import_common87 = require("@nestjs/common");
 
-// src/newsletter/newsletter.service.ts
+// apps/api/src/newsletter/newsletter.service.ts
 var import_common86 = require("@nestjs/common");
 
-// src/newsletter/repositories/newsletter.repository.ts
+// apps/api/src/newsletter/repositories/newsletter.repository.ts
 var import_common85 = require("@nestjs/common");
 var import_mongoose75 = require("@nestjs/mongoose");
 var import_mongoose76 = require("mongoose");
 
-// src/newsletter/schemas/newsletter-subscriber.schema.ts
+// apps/api/src/newsletter/schemas/newsletter-subscriber.schema.ts
 var import_mongoose74 = require("@nestjs/mongoose");
 var __decorate119 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -11245,7 +11245,7 @@ NewsletterSubscriberDoc = __decorate119([
 ], NewsletterSubscriberDoc);
 var NewsletterSubscriberSchema = import_mongoose74.SchemaFactory.createForClass(NewsletterSubscriberDoc);
 
-// src/newsletter/repositories/newsletter.repository.ts
+// apps/api/src/newsletter/repositories/newsletter.repository.ts
 var __decorate120 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11285,7 +11285,7 @@ NewsletterRepository = __decorate120([
   __metadata92("design:paramtypes", [typeof (_a79 = typeof import_mongoose76.Model !== "undefined" && import_mongoose76.Model) === "function" ? _a79 : Object])
 ], NewsletterRepository);
 
-// src/newsletter/newsletter.service.ts
+// apps/api/src/newsletter/newsletter.service.ts
 var __decorate121 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11342,7 +11342,7 @@ NewsletterService = __decorate121([
   __metadata93("design:paramtypes", [typeof (_a80 = typeof MailService !== "undefined" && MailService) === "function" ? _a80 : Object, typeof (_b37 = typeof NewsletterRepository !== "undefined" && NewsletterRepository) === "function" ? _b37 : Object])
 ], NewsletterService);
 
-// src/newsletter/dto/subscribe-newsletter.dto.ts
+// apps/api/src/newsletter/dto/subscribe-newsletter.dto.ts
 var import_class_validator25 = require("class-validator");
 var __decorate122 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -11365,7 +11365,7 @@ __decorate122([
   __metadata94("design:type", String)
 ], SubscribeNewsletterDto.prototype, "email", void 0);
 
-// src/newsletter/newsletter.controller.ts
+// apps/api/src/newsletter/newsletter.controller.ts
 var __decorate123 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11408,7 +11408,7 @@ NewsletterController = __decorate123([
   __metadata95("design:paramtypes", [typeof (_a81 = typeof NewsletterService !== "undefined" && NewsletterService) === "function" ? _a81 : Object])
 ], NewsletterController);
 
-// src/newsletter/newsletter.module.ts
+// apps/api/src/newsletter/newsletter.module.ts
 var __decorate124 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11439,13 +11439,13 @@ NewsletterModule = __decorate124([
   })
 ], NewsletterModule);
 
-// src/calcom/calcom.module.ts
+// apps/api/src/calcom/calcom.module.ts
 var import_common91 = require("@nestjs/common");
 
-// src/calcom/calcom.controller.ts
+// apps/api/src/calcom/calcom.controller.ts
 var import_common90 = require("@nestjs/common");
 
-// src/calcom/calcom.service.ts
+// apps/api/src/calcom/calcom.service.ts
 var import_common89 = require("@nestjs/common");
 var import_config8 = require("@nestjs/config");
 var __decorate125 = function(decorators, target, key, desc) {
@@ -11635,7 +11635,7 @@ CalcomService = __decorate125([
   __metadata96("design:paramtypes", [typeof (_a82 = typeof import_config8.ConfigService !== "undefined" && import_config8.ConfigService) === "function" ? _a82 : Object])
 ], CalcomService);
 
-// src/calcom/dto/create-cal-booking.dto.ts
+// apps/api/src/calcom/dto/create-cal-booking.dto.ts
 var import_class_validator26 = require("class-validator");
 var __decorate126 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -11682,7 +11682,7 @@ __decorate126([
   __metadata97("design:type", String)
 ], CreateCalBookingDto.prototype, "notes", void 0);
 
-// src/calcom/dto/get-cal-slots.dto.ts
+// apps/api/src/calcom/dto/get-cal-slots.dto.ts
 var import_class_validator27 = require("class-validator");
 var __decorate127 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -11717,7 +11717,7 @@ __decorate127([
   __metadata98("design:type", String)
 ], GetCalSlotsDto.prototype, "end", void 0);
 
-// src/calcom/calcom.controller.ts
+// apps/api/src/calcom/calcom.controller.ts
 var __decorate128 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11779,7 +11779,7 @@ CalcomController = __decorate128([
   __metadata99("design:paramtypes", [typeof (_a83 = typeof CalcomService !== "undefined" && CalcomService) === "function" ? _a83 : Object])
 ], CalcomController);
 
-// src/calcom/calcom.module.ts
+// apps/api/src/calcom/calcom.module.ts
 var __decorate129 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11799,11 +11799,11 @@ CalcomModule = __decorate129([
   })
 ], CalcomModule);
 
-// src/tutorial/tutorial.module.ts
+// apps/api/src/tutorial/tutorial.module.ts
 var import_common107 = require("@nestjs/common");
 var import_mongoose105 = require("@nestjs/mongoose");
 
-// src/tutorial/schemas/course.schema.ts
+// apps/api/src/tutorial/schemas/course.schema.ts
 var import_mongoose78 = require("@nestjs/mongoose");
 var import_mongoose79 = require("mongoose");
 var __decorate130 = function(decorators, target, key, desc) {
@@ -11911,11 +11911,11 @@ Course = __decorate130([
 ], Course);
 var CourseSchema = import_mongoose78.SchemaFactory.createForClass(Course);
 
-// src/tutorial/schemas/enrollment.schema.ts
+// apps/api/src/tutorial/schemas/enrollment.schema.ts
 var import_mongoose80 = require("@nestjs/mongoose");
 var import_mongoose81 = require("mongoose");
 
-// src/tutorial/enums/enrollment-status.enum.ts
+// apps/api/src/tutorial/enums/enrollment-status.enum.ts
 var EnrollmentStatus;
 (function(EnrollmentStatus2) {
   EnrollmentStatus2["PENDING"] = "PENDING";
@@ -11923,7 +11923,7 @@ var EnrollmentStatus;
   EnrollmentStatus2["REJECTED"] = "REJECTED";
 })(EnrollmentStatus || (EnrollmentStatus = {}));
 
-// src/tutorial/schemas/enrollment.schema.ts
+// apps/api/src/tutorial/schemas/enrollment.schema.ts
 var __decorate131 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -11971,7 +11971,7 @@ Enrollment = __decorate131([
 var EnrollmentSchema = import_mongoose80.SchemaFactory.createForClass(Enrollment);
 EnrollmentSchema.index({ user: 1, course: 1 }, { unique: true });
 
-// src/tutorial/schemas/wallet.schema.ts
+// apps/api/src/tutorial/schemas/wallet.schema.ts
 var import_mongoose82 = require("@nestjs/mongoose");
 var import_mongoose83 = require("mongoose");
 var __decorate132 = function(decorators, target, key, desc) {
@@ -12009,7 +12009,7 @@ Wallet = __decorate132([
 ], Wallet);
 var WalletSchema = import_mongoose82.SchemaFactory.createForClass(Wallet);
 
-// src/tutorial/schemas/coin-transaction.schema.ts
+// apps/api/src/tutorial/schemas/coin-transaction.schema.ts
 var import_mongoose84 = require("@nestjs/mongoose");
 var import_mongoose85 = require("mongoose");
 var __decorate133 = function(decorators, target, key, desc) {
@@ -12067,11 +12067,11 @@ CoinTransaction = __decorate133([
 ], CoinTransaction);
 var CoinTransactionSchema = import_mongoose84.SchemaFactory.createForClass(CoinTransaction);
 
-// src/tutorial/schemas/payment-request.schema.ts
+// apps/api/src/tutorial/schemas/payment-request.schema.ts
 var import_mongoose86 = require("@nestjs/mongoose");
 var import_mongoose87 = require("mongoose");
 
-// src/tutorial/enums/payment-request.enum.ts
+// apps/api/src/tutorial/enums/payment-request.enum.ts
 var PaymentRequestStatus;
 (function(PaymentRequestStatus2) {
   PaymentRequestStatus2["PENDING"] = "PENDING";
@@ -12084,7 +12084,7 @@ var PaymentRequestType;
   PaymentRequestType2["TOPUP"] = "TOPUP";
 })(PaymentRequestType || (PaymentRequestType = {}));
 
-// src/tutorial/schemas/payment-request.schema.ts
+// apps/api/src/tutorial/schemas/payment-request.schema.ts
 var __decorate134 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -12182,7 +12182,7 @@ var PaymentRequestSchema = import_mongoose86.SchemaFactory.createForClass(Paymen
 PaymentRequestSchema.index({ status: 1, type: 1, createdAt: -1 });
 PaymentRequestSchema.index({ user: 1, createdAt: -1 });
 
-// src/tutorial/schemas/video-access.schema.ts
+// apps/api/src/tutorial/schemas/video-access.schema.ts
 var import_mongoose88 = require("@nestjs/mongoose");
 var import_mongoose89 = require("mongoose");
 var __decorate135 = function(decorators, target, key, desc) {
@@ -12227,7 +12227,7 @@ VideoAccess = __decorate135([
 var VideoAccessSchema = import_mongoose88.SchemaFactory.createForClass(VideoAccess);
 VideoAccessSchema.index({ user: 1, videoId: 1 }, { unique: true });
 
-// src/tutorial/schemas/payment-settings.schema.ts
+// apps/api/src/tutorial/schemas/payment-settings.schema.ts
 var import_mongoose90 = require("@nestjs/mongoose");
 var __decorate136 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -12273,7 +12273,7 @@ PaymentSettings = __decorate136([
 ], PaymentSettings);
 var PaymentSettingsSchema = import_mongoose90.SchemaFactory.createForClass(PaymentSettings);
 
-// src/tutorial/repositories/courses.repository.ts
+// apps/api/src/tutorial/repositories/courses.repository.ts
 var import_common92 = require("@nestjs/common");
 var import_mongoose91 = require("@nestjs/mongoose");
 var import_mongoose92 = require("mongoose");
@@ -12342,7 +12342,7 @@ CoursesRepository = __decorate137([
   __metadata107("design:paramtypes", [typeof (_a90 = typeof import_mongoose92.Model !== "undefined" && import_mongoose92.Model) === "function" ? _a90 : Object])
 ], CoursesRepository);
 
-// src/tutorial/repositories/enrollments.repository.ts
+// apps/api/src/tutorial/repositories/enrollments.repository.ts
 var import_common93 = require("@nestjs/common");
 var import_mongoose93 = require("@nestjs/mongoose");
 var import_mongoose94 = require("mongoose");
@@ -12395,7 +12395,7 @@ EnrollmentsRepository = __decorate138([
   __metadata108("design:paramtypes", [typeof (_a91 = typeof import_mongoose94.Model !== "undefined" && import_mongoose94.Model) === "function" ? _a91 : Object])
 ], EnrollmentsRepository);
 
-// src/tutorial/repositories/wallets.repository.ts
+// apps/api/src/tutorial/repositories/wallets.repository.ts
 var import_common94 = require("@nestjs/common");
 var import_mongoose95 = require("@nestjs/mongoose");
 var import_mongoose96 = require("mongoose");
@@ -12438,7 +12438,7 @@ WalletsRepository = __decorate139([
   __metadata109("design:paramtypes", [typeof (_a92 = typeof import_mongoose96.Model !== "undefined" && import_mongoose96.Model) === "function" ? _a92 : Object])
 ], WalletsRepository);
 
-// src/tutorial/repositories/coin-transactions.repository.ts
+// apps/api/src/tutorial/repositories/coin-transactions.repository.ts
 var import_common95 = require("@nestjs/common");
 var import_mongoose97 = require("@nestjs/mongoose");
 var import_mongoose98 = require("mongoose");
@@ -12478,7 +12478,7 @@ CoinTransactionsRepository = __decorate140([
   __metadata110("design:paramtypes", [typeof (_a93 = typeof import_mongoose98.Model !== "undefined" && import_mongoose98.Model) === "function" ? _a93 : Object])
 ], CoinTransactionsRepository);
 
-// src/tutorial/repositories/payment-requests.repository.ts
+// apps/api/src/tutorial/repositories/payment-requests.repository.ts
 var import_common96 = require("@nestjs/common");
 var import_mongoose99 = require("@nestjs/mongoose");
 var import_mongoose100 = require("mongoose");
@@ -12539,7 +12539,7 @@ PaymentRequestsRepository = __decorate141([
   __metadata111("design:paramtypes", [typeof (_a94 = typeof import_mongoose100.Model !== "undefined" && import_mongoose100.Model) === "function" ? _a94 : Object])
 ], PaymentRequestsRepository);
 
-// src/tutorial/repositories/video-access.repository.ts
+// apps/api/src/tutorial/repositories/video-access.repository.ts
 var import_common97 = require("@nestjs/common");
 var import_mongoose101 = require("@nestjs/mongoose");
 var import_mongoose102 = require("mongoose");
@@ -12582,7 +12582,7 @@ VideoAccessRepository = __decorate142([
   __metadata112("design:paramtypes", [typeof (_a95 = typeof import_mongoose102.Model !== "undefined" && import_mongoose102.Model) === "function" ? _a95 : Object])
 ], VideoAccessRepository);
 
-// src/tutorial/repositories/payment-settings.repository.ts
+// apps/api/src/tutorial/repositories/payment-settings.repository.ts
 var import_common98 = require("@nestjs/common");
 var import_mongoose103 = require("@nestjs/mongoose");
 var import_mongoose104 = require("mongoose");
@@ -12622,7 +12622,7 @@ PaymentSettingsRepository = __decorate143([
   __metadata113("design:paramtypes", [typeof (_a96 = typeof import_mongoose104.Model !== "undefined" && import_mongoose104.Model) === "function" ? _a96 : Object])
 ], PaymentSettingsRepository);
 
-// src/tutorial/services/courses.service.ts
+// apps/api/src/tutorial/services/courses.service.ts
 var import_common99 = require("@nestjs/common");
 var __decorate144 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -12766,7 +12766,7 @@ CoursesService = __decorate144([
   __metadata114("design:paramtypes", [typeof (_a97 = typeof CoursesRepository !== "undefined" && CoursesRepository) === "function" ? _a97 : Object])
 ], CoursesService);
 
-// src/tutorial/services/wallet.service.ts
+// apps/api/src/tutorial/services/wallet.service.ts
 var import_common100 = require("@nestjs/common");
 var __decorate145 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -12833,11 +12833,11 @@ WalletService = __decorate145([
   __metadata115("design:paramtypes", [typeof (_a98 = typeof WalletsRepository !== "undefined" && WalletsRepository) === "function" ? _a98 : Object, typeof (_b44 = typeof CoinTransactionsRepository !== "undefined" && CoinTransactionsRepository) === "function" ? _b44 : Object])
 ], WalletService);
 
-// src/tutorial/services/tutorials-auth.service.ts
+// apps/api/src/tutorial/services/tutorials-auth.service.ts
 var import_common101 = require("@nestjs/common");
 var bcrypt3 = __toESM(require("bcrypt"));
 
-// src/tutorial/utils/generate-password.ts
+// apps/api/src/tutorial/utils/generate-password.ts
 var import_crypto2 = require("crypto");
 var CHARSET = "ABCDEFGHJKMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789";
 function generateTemporaryPassword(length = 10) {
@@ -12850,7 +12850,7 @@ function generateTemporaryPassword(length = 10) {
 }
 __name(generateTemporaryPassword, "generateTemporaryPassword");
 
-// src/tutorial/services/tutorials-auth.service.ts
+// apps/api/src/tutorial/services/tutorials-auth.service.ts
 var __decorate146 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -12907,7 +12907,7 @@ TutorialsAuthService = __decorate146([
   __metadata116("design:paramtypes", [typeof (_a99 = typeof UsersService !== "undefined" && UsersService) === "function" ? _a99 : Object, typeof (_b45 = typeof MailService !== "undefined" && MailService) === "function" ? _b45 : Object])
 ], TutorialsAuthService);
 
-// src/tutorial/services/enrollment.service.ts
+// apps/api/src/tutorial/services/enrollment.service.ts
 var import_common102 = require("@nestjs/common");
 var __decorate147 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13083,7 +13083,7 @@ EnrollmentService = __decorate147([
   __metadata117("design:paramtypes", [typeof (_a100 = typeof CoursesService !== "undefined" && CoursesService) === "function" ? _a100 : Object, typeof (_b46 = typeof WalletService !== "undefined" && WalletService) === "function" ? _b46 : Object, typeof (_c29 = typeof EnrollmentsRepository !== "undefined" && EnrollmentsRepository) === "function" ? _c29 : Object, typeof (_d24 = typeof PaymentRequestsRepository !== "undefined" && PaymentRequestsRepository) === "function" ? _d24 : Object, typeof (_e14 = typeof VideoAccessRepository !== "undefined" && VideoAccessRepository) === "function" ? _e14 : Object, typeof (_f9 = typeof CloudinaryService !== "undefined" && CloudinaryService) === "function" ? _f9 : Object])
 ], EnrollmentService);
 
-// src/tutorial/services/admin-review.service.ts
+// apps/api/src/tutorial/services/admin-review.service.ts
 var import_common103 = require("@nestjs/common");
 var __decorate148 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13182,7 +13182,7 @@ AdminReviewService = __decorate148([
   __metadata118("design:paramtypes", [typeof (_a101 = typeof PaymentRequestsRepository !== "undefined" && PaymentRequestsRepository) === "function" ? _a101 : Object, typeof (_b47 = typeof EnrollmentsRepository !== "undefined" && EnrollmentsRepository) === "function" ? _b47 : Object, typeof (_c30 = typeof CoursesRepository !== "undefined" && CoursesRepository) === "function" ? _c30 : Object, typeof (_d25 = typeof WalletService !== "undefined" && WalletService) === "function" ? _d25 : Object])
 ], AdminReviewService);
 
-// src/tutorial/services/payment-settings.service.ts
+// apps/api/src/tutorial/services/payment-settings.service.ts
 var import_common104 = require("@nestjs/common");
 var __decorate149 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13223,11 +13223,11 @@ PaymentSettingsService = __decorate149([
   __metadata119("design:paramtypes", [typeof (_a102 = typeof PaymentSettingsRepository !== "undefined" && PaymentSettingsRepository) === "function" ? _a102 : Object])
 ], PaymentSettingsService);
 
-// src/tutorial/controllers/tutorials.controller.ts
+// apps/api/src/tutorial/controllers/tutorials.controller.ts
 var import_common105 = require("@nestjs/common");
 var import_platform_express7 = require("@nestjs/platform-express");
 
-// src/tutorial/dto/tutorial-register.dto.ts
+// apps/api/src/tutorial/dto/tutorial-register.dto.ts
 var import_class_validator28 = require("class-validator");
 var __decorate150 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13267,7 +13267,7 @@ __decorate150([
   __metadata120("design:type", String)
 ], TutorialRegisterDto.prototype, "phone", void 0);
 
-// src/tutorial/dto/create-enrollment.dto.ts
+// apps/api/src/tutorial/dto/create-enrollment.dto.ts
 var import_class_validator29 = require("class-validator");
 var __decorate151 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13295,7 +13295,7 @@ __decorate151([
   __metadata121("design:type", String)
 ], CreateEnrollmentDto.prototype, "note", void 0);
 
-// src/tutorial/dto/create-topup.dto.ts
+// apps/api/src/tutorial/dto/create-topup.dto.ts
 var import_class_validator30 = require("class-validator");
 var __decorate152 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13324,7 +13324,7 @@ __decorate152([
   __metadata122("design:type", String)
 ], CreateTopupDto.prototype, "note", void 0);
 
-// src/tutorial/controllers/tutorials.controller.ts
+// apps/api/src/tutorial/controllers/tutorials.controller.ts
 var __decorate153 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -13491,11 +13491,11 @@ TutorialsController = __decorate153([
   __metadata123("design:paramtypes", [typeof (_a103 = typeof TutorialsAuthService !== "undefined" && TutorialsAuthService) === "function" ? _a103 : Object, typeof (_b48 = typeof CoursesService !== "undefined" && CoursesService) === "function" ? _b48 : Object, typeof (_c31 = typeof WalletService !== "undefined" && WalletService) === "function" ? _c31 : Object, typeof (_d26 = typeof EnrollmentService !== "undefined" && EnrollmentService) === "function" ? _d26 : Object, typeof (_e15 = typeof PaymentSettingsService !== "undefined" && PaymentSettingsService) === "function" ? _e15 : Object])
 ], TutorialsController);
 
-// src/tutorial/controllers/tutorials-admin.controller.ts
+// apps/api/src/tutorial/controllers/tutorials-admin.controller.ts
 var import_common106 = require("@nestjs/common");
 var import_platform_express8 = require("@nestjs/platform-express");
 
-// src/tutorial/dto/create-course.dto.ts
+// apps/api/src/tutorial/dto/create-course.dto.ts
 var import_class_validator31 = require("class-validator");
 var __decorate154 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13549,7 +13549,7 @@ __decorate154([
   __metadata124("design:type", Boolean)
 ], CreateCourseDto.prototype, "isPublished", void 0);
 
-// src/tutorial/dto/update-course.dto.ts
+// apps/api/src/tutorial/dto/update-course.dto.ts
 var import_swagger5 = require("@nestjs/swagger");
 var UpdateCourseDto = class extends (0, import_swagger5.PartialType)(CreateCourseDto) {
   static {
@@ -13557,7 +13557,7 @@ var UpdateCourseDto = class extends (0, import_swagger5.PartialType)(CreateCours
   }
 };
 
-// src/tutorial/dto/add-video.dto.ts
+// apps/api/src/tutorial/dto/add-video.dto.ts
 var import_class_validator32 = require("class-validator");
 var __decorate155 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13616,7 +13616,7 @@ __decorate155([
   __metadata125("design:type", Number)
 ], AddVideoDto.prototype, "order", void 0);
 
-// src/tutorial/dto/update-video.dto.ts
+// apps/api/src/tutorial/dto/update-video.dto.ts
 var import_swagger6 = require("@nestjs/swagger");
 var UpdateVideoDto = class extends (0, import_swagger6.PartialType)(AddVideoDto) {
   static {
@@ -13624,7 +13624,7 @@ var UpdateVideoDto = class extends (0, import_swagger6.PartialType)(AddVideoDto)
   }
 };
 
-// src/tutorial/dto/approve-request.dto.ts
+// apps/api/src/tutorial/dto/approve-request.dto.ts
 var import_class_validator33 = require("class-validator");
 var __decorate156 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13654,7 +13654,7 @@ __decorate156([
   __metadata126("design:type", String)
 ], ApproveRequestDto.prototype, "note", void 0);
 
-// src/tutorial/dto/reject-request.dto.ts
+// apps/api/src/tutorial/dto/reject-request.dto.ts
 var import_class_validator34 = require("class-validator");
 var __decorate157 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13677,7 +13677,7 @@ __decorate157([
   __metadata127("design:type", String)
 ], RejectRequestDto.prototype, "reason", void 0);
 
-// src/tutorial/dto/update-payment-settings.dto.ts
+// apps/api/src/tutorial/dto/update-payment-settings.dto.ts
 var import_class_validator35 = require("class-validator");
 var __decorate158 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
@@ -13724,7 +13724,7 @@ __decorate158([
   __metadata128("design:type", String)
 ], UpdatePaymentSettingsDto.prototype, "instructions", void 0);
 
-// src/tutorial/controllers/tutorials-admin.controller.ts
+// apps/api/src/tutorial/controllers/tutorials-admin.controller.ts
 var __decorate159 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -13986,7 +13986,7 @@ TutorialsAdminController = __decorate159([
   __metadata129("design:paramtypes", [typeof (_a104 = typeof CoursesService !== "undefined" && CoursesService) === "function" ? _a104 : Object, typeof (_b49 = typeof AdminReviewService !== "undefined" && AdminReviewService) === "function" ? _b49 : Object, typeof (_c32 = typeof PaymentSettingsService !== "undefined" && PaymentSettingsService) === "function" ? _c32 : Object, typeof (_d27 = typeof CloudinaryService !== "undefined" && CloudinaryService) === "function" ? _d27 : Object])
 ], TutorialsAdminController);
 
-// src/tutorial/tutorial.module.ts
+// apps/api/src/tutorial/tutorial.module.ts
 var __decorate160 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -14037,7 +14037,7 @@ TutorialsModule = __decorate160([
   })
 ], TutorialsModule);
 
-// src/app.module.ts
+// apps/api/src/app.module.ts
 var __decorate161 = function(decorators, target, key, desc) {
   var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
   if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
@@ -14086,7 +14086,7 @@ AppModule = __decorate161([
   })
 ], AppModule);
 
-// api/index.ts
+// apps/api/api/index.ts
 var cachedApp;
 async function bootstrap() {
   const app = await import_core2.NestFactory.create(AppModule);
@@ -14095,7 +14095,12 @@ async function bootstrap() {
   });
   app.setGlobalPrefix("api/v1");
   app.enableCors({
-    origin: process.env.CLIENT_URL,
+    origin: /* @__PURE__ */ __name((origin, callback) => {
+      if (!origin || origin === process.env.CLIENT_URL || origin === "https://www.sarmayax.org" || origin === "https://sarmayax.org") {
+        return callback(null, true);
+      }
+      return callback(new Error("Not allowed by CORS"), false);
+    }, "origin"),
     credentials: true
   });
   app.useGlobalPipes(new import_common109.ValidationPipe({
