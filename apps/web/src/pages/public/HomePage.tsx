@@ -21,6 +21,7 @@ import {
 } from "@/features/home";
 
 import CompanyUpdates from "@/features/home/components/CompanyUpdates";
+import TutorialSection from "@/features/home/components/TutorialSection";
 
 import AssistantLink from "@/features/assistant/components/AssistantLink";
 
@@ -72,8 +73,10 @@ export default function HomePage() {
         <TechnologiesSection />
       </div>
 
-      {/* Shared anchor for both "Portfolio" and "Projects" nav items —
-          only one work-showcase section currently exists. */}
+      <div id="tutorial">
+        <TutorialSection />
+      </div>
+
       <div id="projects">
         <FeaturedProjects />
       </div>
